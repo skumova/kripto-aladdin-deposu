@@ -1,0 +1,1995 @@
+{
+ "guncelleme": "2026-12-14T21:46+00:00",
+ "tarih": "2026-12-13",
+ "durum": "NÖTR",
+ "skor": -1,
+ "skor_max": 6,
+ "sinyaller": [
+  {
+   "kod": "s1_ayrisma",
+   "ad": "Büyük trader ↔ kalabalık",
+   "puan": 1
+  },
+  {
+   "kod": "s2_oi_fiyat",
+   "ad": "Açık pozisyon ↔ fiyat",
+   "puan": 0
+  },
+  {
+   "kod": "s3_kaldirac",
+   "ad": "Kaldıraç kalabalığı",
+   "puan": 0
+  },
+  {
+   "kod": "s4_coinbase",
+   "ad": "Coinbase primi (ABD kurumları)",
+   "puan": 0
+  },
+  {
+   "kod": "s5_stabil",
+   "ad": "Stablecoin basımı",
+   "puan": -1
+  },
+  {
+   "kod": "s6_etf",
+   "ad": "BlackRock ETF akışı",
+   "puan": -1
+  }
+ ],
+ "olcumler": {
+  "ayrisma_z": 1.25,
+  "oi_7g_%": -3.2,
+  "oi_etiket": "short kapama (zayıf yükseliş)",
+  "prim_z": null,
+  "prim_btc_bps": null,
+  "coinbase_prim_%": -0.056,
+  "stabil_30g_%": -2.03,
+  "stabil_toplam_milyar": 281.1,
+  "ibit_cmf": -0.183
+ },
+ "gecmis": [
+  {
+   "tarih": "2026-06-17",
+   "btc": 64509.4,
+   "skor": -1,
+   "ayrisma_z": 0.47,
+   "coinbase_prim_%": -0.076
+  },
+  {
+   "tarih": "2026-06-18",
+   "btc": 62958.01,
+   "skor": -3,
+   "ayrisma_z": 0.51,
+   "coinbase_prim_%": -0.08
+  },
+  {
+   "tarih": "2026-06-19",
+   "btc": 63543.91,
+   "skor": -3,
+   "ayrisma_z": 0.49,
+   "coinbase_prim_%": -0.086
+  },
+  {
+   "tarih": "2026-06-20",
+   "btc": 64298.01,
+   "skor": -3,
+   "ayrisma_z": 0.49,
+   "coinbase_prim_%": -0.097
+  },
+  {
+   "tarih": "2026-06-21",
+   "btc": 63311.99,
+   "skor": -3,
+   "ayrisma_z": 0.53,
+   "coinbase_prim_%": -0.105
+  },
+  {
+   "tarih": "2026-06-22",
+   "btc": 64020.01,
+   "skor": -3,
+   "ayrisma_z": 0.35,
+   "coinbase_prim_%": -0.109
+  },
+  {
+   "tarih": "2026-06-23",
+   "btc": 62734.57,
+   "skor": -3,
+   "ayrisma_z": 0.04,
+   "coinbase_prim_%": -0.117
+  },
+  {
+   "tarih": "2026-06-24",
+   "btc": 61077.99,
+   "skor": -3,
+   "ayrisma_z": -0.26,
+   "coinbase_prim_%": -0.125
+  },
+  {
+   "tarih": "2026-06-25",
+   "btc": 59794.0,
+   "skor": -3,
+   "ayrisma_z": -0.44,
+   "coinbase_prim_%": -0.129
+  },
+  {
+   "tarih": "2026-06-26",
+   "btc": 60097.27,
+   "skor": -3,
+   "ayrisma_z": -0.51,
+   "coinbase_prim_%": -0.136
+  },
+  {
+   "tarih": "2026-06-27",
+   "btc": 60029.0,
+   "skor": -3,
+   "ayrisma_z": -0.53,
+   "coinbase_prim_%": -0.142
+  },
+  {
+   "tarih": "2026-06-28",
+   "btc": 59577.01,
+   "skor": -3,
+   "ayrisma_z": -0.67,
+   "coinbase_prim_%": -0.149
+  },
+  {
+   "tarih": "2026-06-29",
+   "btc": 60260.21,
+   "skor": -4,
+   "ayrisma_z": -0.75,
+   "coinbase_prim_%": -0.157
+  },
+  {
+   "tarih": "2026-06-30",
+   "btc": 58624.71,
+   "skor": -5,
+   "ayrisma_z": -0.76,
+   "coinbase_prim_%": -0.161
+  },
+  {
+   "tarih": "2026-07-01",
+   "btc": 60024.0,
+   "skor": -3,
+   "ayrisma_z": -0.59,
+   "coinbase_prim_%": -0.154
+  },
+  {
+   "tarih": "2026-07-02",
+   "btc": 61560.0,
+   "skor": -2,
+   "ayrisma_z": -0.28,
+   "coinbase_prim_%": -0.15
+  },
+  {
+   "tarih": "2026-07-03",
+   "btc": 62583.26,
+   "skor": -2,
+   "ayrisma_z": 0.01,
+   "coinbase_prim_%": -0.142
+  },
+  {
+   "tarih": "2026-07-04",
+   "btc": 63144.01,
+   "skor": -2,
+   "ayrisma_z": 0.27,
+   "coinbase_prim_%": -0.132
+  },
+  {
+   "tarih": "2026-07-05",
+   "btc": 63650.0,
+   "skor": -2,
+   "ayrisma_z": 0.58,
+   "coinbase_prim_%": -0.123
+  },
+  {
+   "tarih": "2026-07-06",
+   "btc": 64042.02,
+   "skor": -1,
+   "ayrisma_z": 0.87,
+   "coinbase_prim_%": -0.109
+  },
+  {
+   "tarih": "2026-07-07",
+   "btc": 63363.99,
+   "skor": -1,
+   "ayrisma_z": 1.18,
+   "coinbase_prim_%": -0.094
+  },
+  {
+   "tarih": "2026-07-08",
+   "btc": 62290.0,
+   "skor": 0,
+   "ayrisma_z": 1.31,
+   "coinbase_prim_%": -0.091
+  },
+  {
+   "tarih": "2026-07-09",
+   "btc": 63230.0,
+   "skor": 0,
+   "ayrisma_z": 1.35,
+   "coinbase_prim_%": -0.086
+  },
+  {
+   "tarih": "2026-07-10",
+   "btc": 64161.72,
+   "skor": 0,
+   "ayrisma_z": 1.41,
+   "coinbase_prim_%": -0.079
+  },
+  {
+   "tarih": "2026-07-11",
+   "btc": 63819.0,
+   "skor": 0,
+   "ayrisma_z": 1.46,
+   "coinbase_prim_%": -0.076
+  },
+  {
+   "tarih": "2026-07-12",
+   "btc": 63780.0,
+   "skor": 0,
+   "ayrisma_z": 1.52,
+   "coinbase_prim_%": -0.069
+  },
+  {
+   "tarih": "2026-07-13",
+   "btc": 62334.52,
+   "skor": 0,
+   "ayrisma_z": 1.47,
+   "coinbase_prim_%": -0.076
+  },
+  {
+   "tarih": "2026-07-14",
+   "btc": 65043.98,
+   "skor": 1,
+   "ayrisma_z": 1.48,
+   "coinbase_prim_%": -0.079
+  },
+  {
+   "tarih": "2026-07-15",
+   "btc": 64756.28,
+   "skor": 1,
+   "ayrisma_z": 1.67,
+   "coinbase_prim_%": -0.076
+  },
+  {
+   "tarih": "2026-07-16",
+   "btc": 63830.2,
+   "skor": 0,
+   "ayrisma_z": 1.77,
+   "coinbase_prim_%": -0.077
+  },
+  {
+   "tarih": "2026-07-17",
+   "btc": 63931.67,
+   "skor": 1,
+   "ayrisma_z": 1.61,
+   "coinbase_prim_%": -0.078
+  },
+  {
+   "tarih": "2026-07-18",
+   "btc": 64834.22,
+   "skor": 1,
+   "ayrisma_z": 1.4,
+   "coinbase_prim_%": -0.076
+  },
+  {
+   "tarih": "2026-07-19",
+   "btc": 64722.54,
+   "skor": 1,
+   "ayrisma_z": 1.21,
+   "coinbase_prim_%": -0.076
+  },
+  {
+   "tarih": "2026-07-20",
+   "btc": 65255.51,
+   "skor": 1,
+   "ayrisma_z": 1.16,
+   "coinbase_prim_%": -0.069
+  },
+  {
+   "tarih": "2026-07-21",
+   "btc": 66556.16,
+   "skor": 1,
+   "ayrisma_z": 1.2,
+   "coinbase_prim_%": -0.066
+  },
+  {
+   "tarih": "2026-07-22",
+   "btc": 66114.49,
+   "skor": 1,
+   "ayrisma_z": 1.16,
+   "coinbase_prim_%": -0.063
+  },
+  {
+   "tarih": "2026-07-23",
+   "btc": 65098.97,
+   "skor": 1,
+   "ayrisma_z": 1.04,
+   "coinbase_prim_%": -0.06
+  },
+  {
+   "tarih": "2026-07-24",
+   "btc": 64139.99,
+   "skor": 1,
+   "ayrisma_z": 0.97,
+   "coinbase_prim_%": -0.064
+  },
+  {
+   "tarih": "2026-07-25",
+   "btc": 64375.0,
+   "skor": 1,
+   "ayrisma_z": 0.85,
+   "coinbase_prim_%": -0.074
+  },
+  {
+   "tarih": "2026-07-26",
+   "btc": 65399.99,
+   "skor": 0,
+   "ayrisma_z": 0.73,
+   "coinbase_prim_%": -0.077
+  },
+  {
+   "tarih": "2026-07-27",
+   "btc": 63755.86,
+   "skor": 0,
+   "ayrisma_z": 0.69,
+   "coinbase_prim_%": -0.082
+  },
+  {
+   "tarih": "2026-07-28",
+   "btc": 63915.0,
+   "skor": -1,
+   "ayrisma_z": 0.37,
+   "coinbase_prim_%": -0.089
+  },
+  {
+   "tarih": "2026-07-29",
+   "btc": 63984.28,
+   "skor": -1,
+   "ayrisma_z": 0.12,
+   "coinbase_prim_%": -0.102
+  },
+  {
+   "tarih": "2026-07-30",
+   "btc": 64780.02,
+   "skor": -1,
+   "ayrisma_z": 0.07,
+   "coinbase_prim_%": -0.105
+  },
+  {
+   "tarih": "2026-07-31",
+   "btc": 62887.88,
+   "skor": -1,
+   "ayrisma_z": -0.04,
+   "coinbase_prim_%": -0.106
+  },
+  {
+   "tarih": "2026-08-01",
+   "btc": 62823.64,
+   "skor": -1,
+   "ayrisma_z": -0.17,
+   "coinbase_prim_%": -0.102
+  },
+  {
+   "tarih": "2026-08-02",
+   "btc": 63570.0,
+   "skor": -1,
+   "ayrisma_z": -0.22,
+   "coinbase_prim_%": -0.105
+  },
+  {
+   "tarih": "2026-08-03",
+   "btc": 63520.0,
+   "skor": -1,
+   "ayrisma_z": -0.37,
+   "coinbase_prim_%": -0.103
+  },
+  {
+   "tarih": "2026-08-04",
+   "btc": 64106.56,
+   "skor": -1,
+   "ayrisma_z": -0.24,
+   "coinbase_prim_%": -0.1
+  },
+  {
+   "tarih": "2026-08-05",
+   "btc": 64665.23,
+   "skor": -1,
+   "ayrisma_z": -0.17,
+   "coinbase_prim_%": -0.095
+  },
+  {
+   "tarih": "2026-08-06",
+   "btc": 64323.61,
+   "skor": -1,
+   "ayrisma_z": -0.15,
+   "coinbase_prim_%": -0.094
+  },
+  {
+   "tarih": "2026-08-07",
+   "btc": 64923.19,
+   "skor": -1,
+   "ayrisma_z": 0.05,
+   "coinbase_prim_%": -0.087
+  },
+  {
+   "tarih": "2026-08-08",
+   "btc": 64962.6,
+   "skor": 0,
+   "ayrisma_z": 0.33,
+   "coinbase_prim_%": -0.085
+  },
+  {
+   "tarih": "2026-08-09",
+   "btc": 64901.59,
+   "skor": -1,
+   "ayrisma_z": 0.51,
+   "coinbase_prim_%": -0.081
+  },
+  {
+   "tarih": "2026-08-10",
+   "btc": 63970.01,
+   "skor": -1,
+   "ayrisma_z": 0.57,
+   "coinbase_prim_%": -0.082
+  },
+  {
+   "tarih": "2026-08-11",
+   "btc": 63600.0,
+   "skor": -1,
+   "ayrisma_z": 0.36,
+   "coinbase_prim_%": -0.085
+  },
+  {
+   "tarih": "2026-08-12",
+   "btc": 63479.99,
+   "skor": -1,
+   "ayrisma_z": 0.18,
+   "coinbase_prim_%": -0.087
+  },
+  {
+   "tarih": "2026-08-13",
+   "btc": 63490.86,
+   "skor": -1,
+   "ayrisma_z": -0.06,
+   "coinbase_prim_%": -0.089
+  },
+  {
+   "tarih": "2026-08-14",
+   "btc": 63043.56,
+   "skor": -2,
+   "ayrisma_z": -0.36,
+   "coinbase_prim_%": -0.097
+  },
+  {
+   "tarih": "2026-08-15",
+   "btc": 63086.01,
+   "skor": -2,
+   "ayrisma_z": -0.64,
+   "coinbase_prim_%": -0.101
+  },
+  {
+   "tarih": "2026-08-16",
+   "btc": 62900.0,
+   "skor": -3,
+   "ayrisma_z": -0.92,
+   "coinbase_prim_%": -0.104
+  },
+  {
+   "tarih": "2026-08-17",
+   "btc": 64532.1,
+   "skor": -3,
+   "ayrisma_z": -1.04,
+   "coinbase_prim_%": -0.101
+  },
+  {
+   "tarih": "2026-08-18",
+   "btc": 64725.42,
+   "skor": -3,
+   "ayrisma_z": -0.95,
+   "coinbase_prim_%": -0.096
+  },
+  {
+   "tarih": "2026-08-19",
+   "btc": 69334.79,
+   "skor": -1,
+   "ayrisma_z": -0.85,
+   "coinbase_prim_%": -0.087
+  },
+  {
+   "tarih": "2026-08-20",
+   "btc": 73025.15,
+   "skor": 1,
+   "ayrisma_z": -0.55,
+   "coinbase_prim_%": -0.075
+  },
+  {
+   "tarih": "2026-08-21",
+   "btc": 78338.03,
+   "skor": 1,
+   "ayrisma_z": -0.09,
+   "coinbase_prim_%": -0.062
+  },
+  {
+   "tarih": "2026-08-22",
+   "btc": 77074.93,
+   "skor": 2,
+   "ayrisma_z": 0.36,
+   "coinbase_prim_%": -0.051
+  },
+  {
+   "tarih": "2026-08-23",
+   "btc": 77734.0,
+   "skor": 2,
+   "ayrisma_z": 0.78,
+   "coinbase_prim_%": -0.037
+  },
+  {
+   "tarih": "2026-08-24",
+   "btc": 78992.75,
+   "skor": 3,
+   "ayrisma_z": 1.16,
+   "coinbase_prim_%": -0.028
+  },
+  {
+   "tarih": "2026-08-25",
+   "btc": 78539.14,
+   "skor": 3,
+   "ayrisma_z": 1.48,
+   "coinbase_prim_%": -0.021
+  },
+  {
+   "tarih": "2026-08-26",
+   "btc": 79023.75,
+   "skor": 3,
+   "ayrisma_z": 1.67,
+   "coinbase_prim_%": -0.013
+  },
+  {
+   "tarih": "2026-08-27",
+   "btc": 80249.58,
+   "skor": 3,
+   "ayrisma_z": 1.72,
+   "coinbase_prim_%": -0.006
+  },
+  {
+   "tarih": "2026-08-28",
+   "btc": 77845.87,
+   "skor": 2,
+   "ayrisma_z": 1.69,
+   "coinbase_prim_%": -0.005
+  },
+  {
+   "tarih": "2026-08-29",
+   "btc": 78230.0,
+   "skor": 2,
+   "ayrisma_z": 1.54,
+   "coinbase_prim_%": -0.001
+  },
+  {
+   "tarih": "2026-08-30",
+   "btc": 77682.0,
+   "skor": 2,
+   "ayrisma_z": 1.46,
+   "coinbase_prim_%": -0.003
+  },
+  {
+   "tarih": "2026-08-31",
+   "btc": 78581.29,
+   "skor": 2,
+   "ayrisma_z": 1.31,
+   "coinbase_prim_%": -0.004
+  },
+  {
+   "tarih": "2026-09-01",
+   "btc": 77439.0,
+   "skor": 2,
+   "ayrisma_z": 1.14,
+   "coinbase_prim_%": -0.009
+  },
+  {
+   "tarih": "2026-09-02",
+   "btc": 77340.01,
+   "skor": 2,
+   "ayrisma_z": 0.88,
+   "coinbase_prim_%": -0.016
+  },
+  {
+   "tarih": "2026-09-03",
+   "btc": 81270.37,
+   "skor": 1,
+   "ayrisma_z": 0.73,
+   "coinbase_prim_%": -0.022
+  },
+  {
+   "tarih": "2026-09-04",
+   "btc": 79660.77,
+   "skor": 2,
+   "ayrisma_z": 0.73,
+   "coinbase_prim_%": -0.018
+  },
+  {
+   "tarih": "2026-09-05",
+   "btc": 79831.75,
+   "skor": 2,
+   "ayrisma_z": 0.77,
+   "coinbase_prim_%": -0.019
+  },
+  {
+   "tarih": "2026-09-06",
+   "btc": 80341.83,
+   "skor": 3,
+   "ayrisma_z": 0.81,
+   "coinbase_prim_%": -0.016
+  },
+  {
+   "tarih": "2026-09-07",
+   "btc": 79112.01,
+   "skor": 2,
+   "ayrisma_z": 0.89,
+   "coinbase_prim_%": -0.016
+  },
+  {
+   "tarih": "2026-09-08",
+   "btc": 78455.8,
+   "skor": 2,
+   "ayrisma_z": 0.87,
+   "coinbase_prim_%": -0.01
+  },
+  {
+   "tarih": "2026-09-09",
+   "btc": 78306.43,
+   "skor": 2,
+   "ayrisma_z": 1.02,
+   "coinbase_prim_%": -0.008
+  },
+  {
+   "tarih": "2026-09-10",
+   "btc": 76568.72,
+   "skor": 2,
+   "ayrisma_z": 0.82,
+   "coinbase_prim_%": -0.013
+  },
+  {
+   "tarih": "2026-09-11",
+   "btc": 77225.7,
+   "skor": 1,
+   "ayrisma_z": 0.42,
+   "coinbase_prim_%": -0.019
+  },
+  {
+   "tarih": "2026-09-12",
+   "btc": 77278.73,
+   "skor": 1,
+   "ayrisma_z": 0.03,
+   "coinbase_prim_%": -0.022
+  },
+  {
+   "tarih": "2026-09-13",
+   "btc": 76842.01,
+   "skor": 1,
+   "ayrisma_z": -0.48,
+   "coinbase_prim_%": -0.029
+  },
+  {
+   "tarih": "2026-09-14",
+   "btc": 78189.21,
+   "skor": 0,
+   "ayrisma_z": -0.89,
+   "coinbase_prim_%": -0.028
+  },
+  {
+   "tarih": "2026-09-15",
+   "btc": 75644.48,
+   "skor": 0,
+   "ayrisma_z": -1.22,
+   "coinbase_prim_%": -0.038
+  },
+  {
+   "tarih": "2026-09-16",
+   "btc": 76206.01,
+   "skor": 0,
+   "ayrisma_z": -1.51,
+   "coinbase_prim_%": -0.045
+  },
+  {
+   "tarih": "2026-09-17",
+   "btc": 76417.01,
+   "skor": 0,
+   "ayrisma_z": -1.43,
+   "coinbase_prim_%": -0.052
+  },
+  {
+   "tarih": "2026-09-18",
+   "btc": 80883.87,
+   "skor": 1,
+   "ayrisma_z": -1.14,
+   "coinbase_prim_%": -0.051
+  },
+  {
+   "tarih": "2026-09-19",
+   "btc": 81249.99,
+   "skor": 2,
+   "ayrisma_z": -0.71,
+   "coinbase_prim_%": -0.05
+  },
+  {
+   "tarih": "2026-09-20",
+   "btc": 81178.0,
+   "skor": 2,
+   "ayrisma_z": -0.27,
+   "coinbase_prim_%": -0.046
+  },
+  {
+   "tarih": "2026-09-21",
+   "btc": 86620.0,
+   "skor": 2,
+   "ayrisma_z": 0.06,
+   "coinbase_prim_%": -0.047
+  },
+  {
+   "tarih": "2026-09-22",
+   "btc": 86208.56,
+   "skor": 2,
+   "ayrisma_z": 0.4,
+   "coinbase_prim_%": -0.038
+  },
+  {
+   "tarih": "2026-09-23",
+   "btc": 84397.6,
+   "skor": 1,
+   "ayrisma_z": 0.71,
+   "coinbase_prim_%": -0.03
+  },
+  {
+   "tarih": "2026-09-24",
+   "btc": 84410.24,
+   "skor": 2,
+   "ayrisma_z": 0.84,
+   "coinbase_prim_%": -0.021
+  },
+  {
+   "tarih": "2026-09-25",
+   "btc": 84099.99,
+   "skor": 2,
+   "ayrisma_z": 0.78,
+   "coinbase_prim_%": -0.021
+  },
+  {
+   "tarih": "2026-09-26",
+   "btc": 84433.1,
+   "skor": 1,
+   "ayrisma_z": 0.58,
+   "coinbase_prim_%": -0.021
+  },
+  {
+   "tarih": "2026-09-27",
+   "btc": 84472.0,
+   "skor": 1,
+   "ayrisma_z": 0.4,
+   "coinbase_prim_%": -0.019
+  },
+  {
+   "tarih": "2026-09-28",
+   "btc": 83500.01,
+   "skor": 1,
+   "ayrisma_z": 0.18,
+   "coinbase_prim_%": -0.022
+  },
+  {
+   "tarih": "2026-09-29",
+   "btc": 83663.66,
+   "skor": 1,
+   "ayrisma_z": 0.02,
+   "coinbase_prim_%": -0.025
+  },
+  {
+   "tarih": "2026-09-30",
+   "btc": 83623.6,
+   "skor": 1,
+   "ayrisma_z": -0.04,
+   "coinbase_prim_%": -0.033
+  },
+  {
+   "tarih": "2026-10-01",
+   "btc": 84880.05,
+   "skor": 1,
+   "ayrisma_z": -0.04,
+   "coinbase_prim_%": -0.034
+  },
+  {
+   "tarih": "2026-10-02",
+   "btc": 84518.01,
+   "skor": 1,
+   "ayrisma_z": 0.03,
+   "coinbase_prim_%": -0.035
+  },
+  {
+   "tarih": "2026-10-03",
+   "btc": 84753.56,
+   "skor": 1,
+   "ayrisma_z": -0.04,
+   "coinbase_prim_%": -0.034
+  },
+  {
+   "tarih": "2026-10-04",
+   "btc": 86530.0,
+   "skor": 2,
+   "ayrisma_z": -0.08,
+   "coinbase_prim_%": -0.036
+  },
+  {
+   "tarih": "2026-10-05",
+   "btc": 85766.87,
+   "skor": 2,
+   "ayrisma_z": 0.06,
+   "coinbase_prim_%": -0.032
+  },
+  {
+   "tarih": "2026-10-06",
+   "btc": 85549.93,
+   "skor": 2,
+   "ayrisma_z": 0.12,
+   "coinbase_prim_%": -0.029
+  },
+  {
+   "tarih": "2026-10-07",
+   "btc": 83321.81,
+   "skor": 1,
+   "ayrisma_z": -0.09,
+   "coinbase_prim_%": -0.026
+  },
+  {
+   "tarih": "2026-10-08",
+   "btc": 81754.45,
+   "skor": 1,
+   "ayrisma_z": -0.36,
+   "coinbase_prim_%": -0.031
+  },
+  {
+   "tarih": "2026-10-09",
+   "btc": 82635.55,
+   "skor": 1,
+   "ayrisma_z": -0.62,
+   "coinbase_prim_%": -0.045
+  },
+  {
+   "tarih": "2026-10-10",
+   "btc": 82988.36,
+   "skor": 1,
+   "ayrisma_z": -0.71,
+   "coinbase_prim_%": -0.056
+  },
+  {
+   "tarih": "2026-10-11",
+   "btc": 83773.12,
+   "skor": 0,
+   "ayrisma_z": -0.86,
+   "coinbase_prim_%": -0.069
+  },
+  {
+   "tarih": "2026-10-12",
+   "btc": 81850.0,
+   "skor": -1,
+   "ayrisma_z": -1.09,
+   "coinbase_prim_%": -0.084
+  },
+  {
+   "tarih": "2026-10-13",
+   "btc": 83169.0,
+   "skor": -1,
+   "ayrisma_z": -1.22,
+   "coinbase_prim_%": -0.094
+  },
+  {
+   "tarih": "2026-10-14",
+   "btc": 81682.01,
+   "skor": -1,
+   "ayrisma_z": -1.21,
+   "coinbase_prim_%": -0.107
+  },
+  {
+   "tarih": "2026-10-15",
+   "btc": 82245.93,
+   "skor": -1,
+   "ayrisma_z": -1.24,
+   "coinbase_prim_%": -0.116
+  },
+  {
+   "tarih": "2026-10-16",
+   "btc": 81615.64,
+   "skor": -2,
+   "ayrisma_z": -1.23,
+   "coinbase_prim_%": -0.12
+  },
+  {
+   "tarih": "2026-10-17",
+   "btc": 81491.04,
+   "skor": -2,
+   "ayrisma_z": -1.24,
+   "coinbase_prim_%": -0.127
+  },
+  {
+   "tarih": "2026-10-18",
+   "btc": 82116.0,
+   "skor": -2,
+   "ayrisma_z": -1.3,
+   "coinbase_prim_%": -0.129
+  },
+  {
+   "tarih": "2026-10-19",
+   "btc": 81938.4,
+   "skor": -3,
+   "ayrisma_z": -1.29,
+   "coinbase_prim_%": -0.128
+  },
+  {
+   "tarih": "2026-10-20",
+   "btc": 83028.15,
+   "skor": -3,
+   "ayrisma_z": -1.33,
+   "coinbase_prim_%": -0.132
+  },
+  {
+   "tarih": "2026-10-21",
+   "btc": 84093.42,
+   "skor": -2,
+   "ayrisma_z": -1.07,
+   "coinbase_prim_%": -0.124
+  },
+  {
+   "tarih": "2026-10-22",
+   "btc": 81416.09,
+   "skor": -3,
+   "ayrisma_z": -0.98,
+   "coinbase_prim_%": -0.123
+  },
+  {
+   "tarih": "2026-10-23",
+   "btc": 81189.43,
+   "skor": -4,
+   "ayrisma_z": -1.15,
+   "coinbase_prim_%": -0.122
+  },
+  {
+   "tarih": "2026-10-24",
+   "btc": 80888.16,
+   "skor": -4,
+   "ayrisma_z": -1.26,
+   "coinbase_prim_%": -0.123
+  },
+  {
+   "tarih": "2026-10-25",
+   "btc": 80154.09,
+   "skor": -4,
+   "ayrisma_z": -1.27,
+   "coinbase_prim_%": -0.122
+  },
+  {
+   "tarih": "2026-10-26",
+   "btc": 80150.56,
+   "skor": -4,
+   "ayrisma_z": -1.36,
+   "coinbase_prim_%": -0.13
+  },
+  {
+   "tarih": "2026-10-27",
+   "btc": 80909.77,
+   "skor": -3,
+   "ayrisma_z": -1.38,
+   "coinbase_prim_%": -0.134
+  },
+  {
+   "tarih": "2026-10-28",
+   "btc": 81343.5,
+   "skor": -3,
+   "ayrisma_z": -1.49,
+   "coinbase_prim_%": -0.139
+  },
+  {
+   "tarih": "2026-10-29",
+   "btc": 77991.89,
+   "skor": -3,
+   "ayrisma_z": -1.34,
+   "coinbase_prim_%": -0.159
+  },
+  {
+   "tarih": "2026-10-30",
+   "btc": 77368.77,
+   "skor": -3,
+   "ayrisma_z": -1.23,
+   "coinbase_prim_%": -0.174
+  },
+  {
+   "tarih": "2026-10-31",
+   "btc": 77582.02,
+   "skor": -3,
+   "ayrisma_z": -1.15,
+   "coinbase_prim_%": -0.182
+  },
+  {
+   "tarih": "2026-11-01",
+   "btc": 78354.0,
+   "skor": -3,
+   "ayrisma_z": -1.06,
+   "coinbase_prim_%": -0.186
+  },
+  {
+   "tarih": "2026-11-02",
+   "btc": 76816.0,
+   "skor": -3,
+   "ayrisma_z": -0.9,
+   "coinbase_prim_%": -0.188
+  },
+  {
+   "tarih": "2026-11-03",
+   "btc": 77453.86,
+   "skor": -3,
+   "ayrisma_z": -0.79,
+   "coinbase_prim_%": -0.19
+  },
+  {
+   "tarih": "2026-11-04",
+   "btc": 80504.01,
+   "skor": -2,
+   "ayrisma_z": -0.55,
+   "coinbase_prim_%": -0.187
+  },
+  {
+   "tarih": "2026-11-05",
+   "btc": 76088.01,
+   "skor": -3,
+   "ayrisma_z": -0.4,
+   "coinbase_prim_%": -0.17
+  },
+  {
+   "tarih": "2026-11-06",
+   "btc": 75844.0,
+   "skor": -2,
+   "ayrisma_z": -0.38,
+   "coinbase_prim_%": -0.157
+  },
+  {
+   "tarih": "2026-11-07",
+   "btc": 75867.59,
+   "skor": -2,
+   "ayrisma_z": -0.36,
+   "coinbase_prim_%": -0.149
+  },
+  {
+   "tarih": "2026-11-08",
+   "btc": 74851.44,
+   "skor": -2,
+   "ayrisma_z": -0.37,
+   "coinbase_prim_%": -0.145
+  },
+  {
+   "tarih": "2026-11-09",
+   "btc": 75368.41,
+   "skor": -2,
+   "ayrisma_z": -0.54,
+   "coinbase_prim_%": -0.139
+  },
+  {
+   "tarih": "2026-11-10",
+   "btc": 73796.06,
+   "skor": -2,
+   "ayrisma_z": -0.68,
+   "coinbase_prim_%": -0.137
+  },
+  {
+   "tarih": "2026-11-11",
+   "btc": 74015.19,
+   "skor": -2,
+   "ayrisma_z": -0.95,
+   "coinbase_prim_%": -0.14
+  },
+  {
+   "tarih": "2026-11-12",
+   "btc": 71460.0,
+   "skor": -3,
+   "ayrisma_z": -1.12,
+   "coinbase_prim_%": -0.136
+  },
+  {
+   "tarih": "2026-11-13",
+   "btc": 68314.0,
+   "skor": -3,
+   "ayrisma_z": -1.12,
+   "coinbase_prim_%": -0.131
+  },
+  {
+   "tarih": "2026-11-14",
+   "btc": 64150.0,
+   "skor": -3,
+   "ayrisma_z": -1.14,
+   "coinbase_prim_%": -0.116
+  },
+  {
+   "tarih": "2026-11-15",
+   "btc": 65351.05,
+   "skor": -2,
+   "ayrisma_z": -1.01,
+   "coinbase_prim_%": -0.106
+  },
+  {
+   "tarih": "2026-11-16",
+   "btc": 64882.87,
+   "skor": -2,
+   "ayrisma_z": -0.82,
+   "coinbase_prim_%": -0.099
+  },
+  {
+   "tarih": "2026-11-17",
+   "btc": 64947.35,
+   "skor": -1,
+   "ayrisma_z": -0.62,
+   "coinbase_prim_%": -0.097
+  },
+  {
+   "tarih": "2026-11-18",
+   "btc": 63068.22,
+   "skor": -2,
+   "ayrisma_z": -0.47,
+   "coinbase_prim_%": -0.099
+  },
+  {
+   "tarih": "2026-11-19",
+   "btc": 61986.73,
+   "skor": -2,
+   "ayrisma_z": -0.07,
+   "coinbase_prim_%": -0.098
+  },
+  {
+   "tarih": "2026-11-20",
+   "btc": 58951.51,
+   "skor": -3,
+   "ayrisma_z": 0.18,
+   "coinbase_prim_%": -0.115
+  },
+  {
+   "tarih": "2026-11-21",
+   "btc": 60215.77,
+   "skor": -3,
+   "ayrisma_z": 0.62,
+   "coinbase_prim_%": -0.139
+  },
+  {
+   "tarih": "2026-11-22",
+   "btc": 61271.08,
+   "skor": -2,
+   "ayrisma_z": 0.93,
+   "coinbase_prim_%": -0.156
+  },
+  {
+   "tarih": "2026-11-23",
+   "btc": 61270.93,
+   "skor": -2,
+   "ayrisma_z": 1.15,
+   "coinbase_prim_%": -0.161
+  },
+  {
+   "tarih": "2026-11-24",
+   "btc": 59832.0,
+   "skor": -2,
+   "ayrisma_z": 1.17,
+   "coinbase_prim_%": -0.166
+  },
+  {
+   "tarih": "2026-11-25",
+   "btc": 60458.01,
+   "skor": -2,
+   "ayrisma_z": 1.15,
+   "coinbase_prim_%": -0.164
+  },
+  {
+   "tarih": "2026-11-26",
+   "btc": 60577.18,
+   "skor": -2,
+   "ayrisma_z": 1.0,
+   "coinbase_prim_%": -0.167
+  },
+  {
+   "tarih": "2026-11-27",
+   "btc": 59923.1,
+   "skor": -2,
+   "ayrisma_z": 1.06,
+   "coinbase_prim_%": -0.149
+  },
+  {
+   "tarih": "2026-11-28",
+   "btc": 59373.34,
+   "skor": -2,
+   "ayrisma_z": 0.92,
+   "coinbase_prim_%": -0.132
+  },
+  {
+   "tarih": "2026-11-29",
+   "btc": 60013.02,
+   "skor": -4,
+   "ayrisma_z": 0.65,
+   "coinbase_prim_%": -0.124
+  },
+  {
+   "tarih": "2026-11-30",
+   "btc": 59612.76,
+   "skor": -4,
+   "ayrisma_z": 0.47,
+   "coinbase_prim_%": -0.123
+  },
+  {
+   "tarih": "2026-12-01",
+   "btc": 59696.32,
+   "skor": -3,
+   "ayrisma_z": 0.52,
+   "coinbase_prim_%": -0.118
+  },
+  {
+   "tarih": "2026-12-02",
+   "btc": 58934.83,
+   "skor": -4,
+   "ayrisma_z": 0.49,
+   "coinbase_prim_%": -0.119
+  },
+  {
+   "tarih": "2026-12-03",
+   "btc": 52853.16,
+   "skor": -4,
+   "ayrisma_z": 0.37,
+   "coinbase_prim_%": -0.127
+  },
+  {
+   "tarih": "2026-12-04",
+   "btc": 45500.0,
+   "skor": -3,
+   "ayrisma_z": 0.28,
+   "coinbase_prim_%": -0.134
+  },
+  {
+   "tarih": "2026-12-05",
+   "btc": 43078.71,
+   "skor": -3,
+   "ayrisma_z": 0.36,
+   "coinbase_prim_%": -0.139
+  },
+  {
+   "tarih": "2026-12-06",
+   "btc": 46428.74,
+   "skor": -3,
+   "ayrisma_z": 0.49,
+   "coinbase_prim_%": -0.133
+  },
+  {
+   "tarih": "2026-12-07",
+   "btc": 47428.06,
+   "skor": -3,
+   "ayrisma_z": 0.68,
+   "coinbase_prim_%": -0.125
+  },
+  {
+   "tarih": "2026-12-08",
+   "btc": 47328.08,
+   "skor": -3,
+   "ayrisma_z": 0.7,
+   "coinbase_prim_%": -0.121
+  },
+  {
+   "tarih": "2026-12-09",
+   "btc": 50433.05,
+   "skor": -1,
+   "ayrisma_z": 0.86,
+   "coinbase_prim_%": -0.101
+  },
+  {
+   "tarih": "2026-12-10",
+   "btc": 46920.25,
+   "skor": -1,
+   "ayrisma_z": 1.14,
+   "coinbase_prim_%": -0.084
+  },
+  {
+   "tarih": "2026-12-11",
+   "btc": 46962.88,
+   "skor": -1,
+   "ayrisma_z": 1.28,
+   "coinbase_prim_%": -0.071
+  },
+  {
+   "tarih": "2026-12-12",
+   "btc": 47625.38,
+   "skor": 0,
+   "ayrisma_z": 1.25,
+   "coinbase_prim_%": -0.058
+  },
+  {
+   "tarih": "2026-12-13",
+   "btc": 47601.21,
+   "skor": -1,
+   "ayrisma_z": 1.25,
+   "coinbase_prim_%": -0.056
+  }
+ ],
+ "coinler": [
+  {
+   "coin": "EDEN",
+   "ayrisma_z": 3.2,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 1859.4,
+   "fiyat_7g_%": 284.3,
+   "prim_z": null,
+   "agresif_alici_%": 3.78,
+   "akilli_skor": 1.08
+  },
+  {
+   "coin": "TRX",
+   "ayrisma_z": 1.27,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 2.3,
+   "fiyat_7g_%": 4.7,
+   "prim_z": null,
+   "agresif_alici_%": 6.96,
+   "akilli_skor": 0.96
+  },
+  {
+   "coin": "ETH",
+   "ayrisma_z": 2.4,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 2.3,
+   "fiyat_7g_%": 2.6,
+   "prim_z": null,
+   "agresif_alici_%": 0.61,
+   "akilli_skor": 0.69
+  },
+  {
+   "coin": "INIT",
+   "ayrisma_z": 0.14,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 20.0,
+   "fiyat_7g_%": 46.7,
+   "prim_z": null,
+   "agresif_alici_%": 0.39,
+   "akilli_skor": 0.29
+  },
+  {
+   "coin": "BNB",
+   "ayrisma_z": 0.96,
+   "oi_fiyat": 0,
+   "oi_etiket": "long tasfiyesi (temizlik)",
+   "oi_7g_%": -9.6,
+   "fiyat_7g_%": -2.0,
+   "prim_z": null,
+   "agresif_alici_%": 1.11,
+   "akilli_skor": 0.24
+  },
+  {
+   "coin": "LTC",
+   "ayrisma_z": -0.3,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 18.7,
+   "fiyat_7g_%": 15.3,
+   "prim_z": null,
+   "agresif_alici_%": -0.11,
+   "akilli_skor": 0.17
+  },
+  {
+   "coin": "ADA",
+   "ayrisma_z": 0.29,
+   "oi_fiyat": 0,
+   "oi_etiket": "long tasfiyesi (temizlik)",
+   "oi_7g_%": -3.8,
+   "fiyat_7g_%": -4.2,
+   "prim_z": null,
+   "agresif_alici_%": -0.14,
+   "akilli_skor": 0.02
+  },
+  {
+   "coin": "SAPIEN",
+   "ayrisma_z": -1.43,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 124.3,
+   "fiyat_7g_%": 34.7,
+   "prim_z": null,
+   "agresif_alici_%": 0.14,
+   "akilli_skor": 0.01
+  },
+  {
+   "coin": "MIRA",
+   "ayrisma_z": 0.82,
+   "oi_fiyat": 0,
+   "oi_etiket": "short kapama (zayıf yükseliş)",
+   "oi_7g_%": -8.8,
+   "fiyat_7g_%": 3.0,
+   "prim_z": null,
+   "agresif_alici_%": -1.17,
+   "akilli_skor": 0.01
+  },
+  {
+   "coin": "PUMP",
+   "ayrisma_z": -1.0,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 3.1,
+   "fiyat_7g_%": 2.3,
+   "prim_z": null,
+   "agresif_alici_%": -0.81,
+   "akilli_skor": -0.01
+  },
+  {
+   "coin": "AT",
+   "ayrisma_z": -1.9,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 209.0,
+   "fiyat_7g_%": 56.6,
+   "prim_z": null,
+   "agresif_alici_%": 0.5,
+   "akilli_skor": -0.04
+  },
+  {
+   "coin": "DOGE",
+   "ayrisma_z": -0.25,
+   "oi_fiyat": 0,
+   "oi_etiket": "long tasfiyesi (temizlik)",
+   "oi_7g_%": -11.3,
+   "fiyat_7g_%": -2.4,
+   "prim_z": null,
+   "agresif_alici_%": 0.06,
+   "akilli_skor": -0.06
+  },
+  {
+   "coin": "STRK",
+   "ayrisma_z": -0.79,
+   "oi_fiyat": 0,
+   "oi_etiket": "long tasfiyesi (temizlik)",
+   "oi_7g_%": -32.0,
+   "fiyat_7g_%": -34.2,
+   "prim_z": null,
+   "agresif_alici_%": 1.0,
+   "akilli_skor": -0.06
+  },
+  {
+   "coin": "SUI",
+   "ayrisma_z": -0.6,
+   "oi_fiyat": 0,
+   "oi_etiket": "belirgin akış yok",
+   "oi_7g_%": -7.6,
+   "fiyat_7g_%": -1.6,
+   "prim_z": null,
+   "agresif_alici_%": 0.28,
+   "akilli_skor": -0.09
+  },
+  {
+   "coin": "ENA",
+   "ayrisma_z": -2.03,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 26.6,
+   "fiyat_7g_%": 9.9,
+   "prim_z": null,
+   "agresif_alici_%": 0.16,
+   "akilli_skor": -0.09
+  },
+  {
+   "coin": "ZEC",
+   "ayrisma_z": -0.59,
+   "oi_fiyat": 0,
+   "oi_etiket": "long tasfiyesi (temizlik)",
+   "oi_7g_%": -12.4,
+   "fiyat_7g_%": -11.7,
+   "prim_z": null,
+   "agresif_alici_%": -0.45,
+   "akilli_skor": -0.16
+  },
+  {
+   "coin": "XRP",
+   "ayrisma_z": -1.87,
+   "oi_fiyat": 0,
+   "oi_etiket": "belirgin akış yok",
+   "oi_7g_%": -1.5,
+   "fiyat_7g_%": 2.1,
+   "prim_z": null,
+   "agresif_alici_%": 1.55,
+   "akilli_skor": -0.19
+  },
+  {
+   "coin": "SOL",
+   "ayrisma_z": -1.23,
+   "oi_fiyat": 0,
+   "oi_etiket": "long tasfiyesi (temizlik)",
+   "oi_7g_%": -10.6,
+   "fiyat_7g_%": -6.1,
+   "prim_z": null,
+   "agresif_alici_%": 0.22,
+   "akilli_skor": -0.2
+  },
+  {
+   "coin": "LINK",
+   "ayrisma_z": -1.06,
+   "oi_fiyat": 0,
+   "oi_etiket": "long tasfiyesi (temizlik)",
+   "oi_7g_%": -4.8,
+   "fiyat_7g_%": -4.5,
+   "prim_z": null,
+   "agresif_alici_%": -0.21,
+   "akilli_skor": -0.22
+  },
+  {
+   "coin": "BTC",
+   "ayrisma_z": 0.1,
+   "oi_fiyat": 0,
+   "oi_etiket": "short kapama (zayıf yükseliş)",
+   "oi_7g_%": -3.2,
+   "fiyat_7g_%": 2.5,
+   "prim_z": null,
+   "agresif_alici_%": -2.4,
+   "akilli_skor": -0.23
+  },
+  {
+   "coin": "UNI",
+   "ayrisma_z": -0.86,
+   "oi_fiyat": 0,
+   "oi_etiket": "belirgin akış yok",
+   "oi_7g_%": 5.8,
+   "fiyat_7g_%": -1.2,
+   "prim_z": null,
+   "agresif_alici_%": -1.19,
+   "akilli_skor": -0.27
+  },
+  {
+   "coin": "XPL",
+   "ayrisma_z": -2.86,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 12.2,
+   "fiyat_7g_%": 12.4,
+   "prim_z": null,
+   "agresif_alici_%": -0.22,
+   "akilli_skor": -0.27
+  },
+  {
+   "coin": "WLD",
+   "ayrisma_z": -1.25,
+   "oi_fiyat": 0,
+   "oi_etiket": "belirgin akış yok",
+   "oi_7g_%": 3.4,
+   "fiyat_7g_%": 0.4,
+   "prim_z": null,
+   "agresif_alici_%": -1.01,
+   "akilli_skor": -0.32
+  },
+  {
+   "coin": "TAO",
+   "ayrisma_z": -1.94,
+   "oi_fiyat": 0,
+   "oi_etiket": "long tasfiyesi (temizlik)",
+   "oi_7g_%": -2.7,
+   "fiyat_7g_%": -4.4,
+   "prim_z": null,
+   "agresif_alici_%": 0.04,
+   "akilli_skor": -0.34
+  },
+  {
+   "coin": "XAUT",
+   "ayrisma_z": -0.96,
+   "oi_fiyat": 0,
+   "oi_etiket": "belirgin akış yok",
+   "oi_7g_%": -11.7,
+   "fiyat_7g_%": -1.6,
+   "prim_z": null,
+   "agresif_alici_%": -1.91,
+   "akilli_skor": -0.36
+  },
+  {
+   "coin": "TRUMP",
+   "ayrisma_z": -1.53,
+   "oi_fiyat": 0,
+   "oi_etiket": "belirgin akış yok",
+   "oi_7g_%": 28.4,
+   "fiyat_7g_%": -0.3,
+   "prim_z": null,
+   "agresif_alici_%": -1.07,
+   "akilli_skor": -0.37
+  },
+  {
+   "coin": "NEAR",
+   "ayrisma_z": -1.64,
+   "oi_fiyat": -1,
+   "oi_etiket": "yeni short açılıyor",
+   "oi_7g_%": 10.8,
+   "fiyat_7g_%": -13.0,
+   "prim_z": null,
+   "agresif_alici_%": -0.57,
+   "akilli_skor": -0.6
+  }
+ ],
+ "motor": {
+  "tahmini_vol_%": 50.9,
+  "vol_carpan": 0.88,
+  "durum_carpan": 0.75,
+  "kripto_maruziyet_%": 66.3,
+  "usdt_%": 33.7,
+  "ort_korelasyon": 0.53,
+  "korelasyon_cokusu": false,
+  "gerekce": [
+   "Hedef oynaklık %45 / kripto sepetinin tahmini oynaklığı %51 → ×0,88",
+   "Akıllı para durumu NÖTR → ×0,75",
+   "30 günlük ortalama korelasyon 0,53"
+  ]
+ },
+ "hedef": [
+  {
+   "coin": "ETH",
+   "agirlik_%": 13.3
+  },
+  {
+   "coin": "TRX",
+   "agirlik_%": 10.0
+  },
+  {
+   "coin": "BNB",
+   "agirlik_%": 10.0
+  },
+  {
+   "coin": "ADA",
+   "agirlik_%": 9.4
+  },
+  {
+   "coin": "LTC",
+   "agirlik_%": 9.2
+  },
+  {
+   "coin": "BTC",
+   "agirlik_%": 8.6
+  },
+  {
+   "coin": "EDEN",
+   "agirlik_%": 3.7
+  },
+  {
+   "coin": "INIT",
+   "agirlik_%": 2.2
+  },
+  {
+   "coin": "USDT",
+   "agirlik_%": 33.7
+  }
+ ],
+ "analiz_adi": "Aladdin'in önerdiği portföy (1.000 USDT varsayımı)",
+ "portfoy_kaynak": null,
+ "deger_usdt": 1000.0,
+ "risk": {
+  "vol_yil_%": 29.3,
+  "var95_30g_%": 21.8,
+  "cvar95_30g_%": 24.5,
+  "var95_30g_usdt": 218.08,
+  "beta_btc": 0.59,
+  "en_kotu_dusus_%": -40.0,
+  "etkin_bahis": 6.4,
+  "tablo": [
+   {
+    "coin": "ETH",
+    "agirlik_%": 13.3,
+    "risk_katki_%": 23.5,
+    "oynaklik_%": 61.2
+   },
+   {
+    "coin": "ADA",
+    "agirlik_%": 9.4,
+    "risk_katki_%": 19.4,
+    "oynaklik_%": 74.0
+   },
+   {
+    "coin": "LTC",
+    "agirlik_%": 9.2,
+    "risk_katki_%": 13.9,
+    "oynaklik_%": 56.9
+   },
+   {
+    "coin": "BNB",
+    "agirlik_%": 10.0,
+    "risk_katki_%": 13.2,
+    "oynaklik_%": 48.9
+   },
+   {
+    "coin": "BTC",
+    "agirlik_%": 8.6,
+    "risk_katki_%": 11.7,
+    "oynaklik_%": 49.0
+   },
+   {
+    "coin": "EDEN",
+    "agirlik_%": 3.7,
+    "risk_katki_%": 10.3,
+    "oynaklik_%": 174.6
+   },
+   {
+    "coin": "INIT",
+    "agirlik_%": 2.2,
+    "risk_katki_%": 4.4,
+    "oynaklik_%": 167.0
+   },
+   {
+    "coin": "TRX",
+    "agirlik_%": 10.0,
+    "risk_katki_%": 3.6,
+    "oynaklik_%": 26.4
+   },
+   {
+    "coin": "USDT",
+    "agirlik_%": 33.7,
+    "risk_katki_%": 0.0,
+    "oynaklik_%": 0.0
+   }
+  ]
+ },
+ "senaryo": [
+  {
+   "senaryo": "BTC −%15 tek gün (kaldıraç tasfiye zinciri)",
+   "portfoy_%": -10.6,
+   "usdt": -106.46,
+   "en_cok": "ADA %-21,8"
+  },
+  {
+   "senaryo": "BTC −%30",
+   "portfoy_%": -18.9,
+   "usdt": -188.93,
+   "en_cok": "ADA %-34,0"
+  },
+  {
+   "senaryo": "Ayı piyasası: BTC −%50",
+   "portfoy_%": -33.4,
+   "usdt": -334.31,
+   "en_cok": "ADA %-55,4"
+  },
+  {
+   "senaryo": "ETH −%40",
+   "portfoy_%": -21.5,
+   "usdt": -214.54,
+   "en_cok": "ETH %-40,0"
+  },
+  {
+   "senaryo": "Son 1 yılın en kötü haftası (2026-12-05, BTC %-27,4)",
+   "portfoy_%": -13.8,
+   "usdt": -138.17,
+   "en_cok": ""
+  }
+ ],
+ "katki": {
+  "toplam_usdt": 250.0,
+  "usdt_bekleyen": 84.17,
+  "liste": [
+   {
+    "coin": "ETH",
+    "usdt": 33.2,
+    "fiyat": 1469.86,
+    "adet": 0.022587
+   },
+   {
+    "coin": "TRX",
+    "usdt": 24.88,
+    "fiyat": 0.2765,
+    "adet": 89.963834
+   },
+   {
+    "coin": "BNB",
+    "usdt": 24.88,
+    "fiyat": 449.19,
+    "adet": 0.055377
+   },
+   {
+    "coin": "ADA",
+    "usdt": 23.62,
+    "fiyat": 0.1237,
+    "adet": 190.986257
+   },
+   {
+    "coin": "LTC",
+    "usdt": 22.95,
+    "fiyat": 40.04,
+    "adet": 0.573177
+   },
+   {
+    "coin": "BTC",
+    "usdt": 21.55,
+    "fiyat": 47601.21,
+    "adet": 0.000453
+   },
+   {
+    "coin": "EDEN",
+    "usdt": 9.25,
+    "fiyat": 0.13451,
+    "adet": 68.768121
+   },
+   {
+    "coin": "INIT",
+    "usdt": 5.5,
+    "fiyat": 0.16223,
+    "adet": 33.902484
+   }
+  ],
+  "varsayim": true
+ },
+ "miknatis": {
+  "BTC": {
+   "fiyat": 46521.52,
+   "long_tasfiye_alti": [
+    {
+     "yon": "long",
+     "fiyat": 45600.33,
+     "uzaklik_%": -2.0,
+     "tahmini_musd": 109.2
+    },
+    {
+     "yon": "long",
+     "fiyat": 43160.04,
+     "uzaklik_%": -7.2,
+     "tahmini_musd": 86.4
+    },
+    {
+     "yon": "long",
+     "fiyat": 42944.78,
+     "uzaklik_%": -7.7,
+     "tahmini_musd": 102.1
+    }
+   ],
+   "short_tasfiye_ustu": [
+    {
+     "yon": "short",
+     "fiyat": 51671.95,
+     "uzaklik_%": 11.1,
+     "tahmini_musd": 83.0
+    },
+    {
+     "yon": "short",
+     "fiyat": 52452.87,
+     "uzaklik_%": 12.7,
+     "tahmini_musd": 97.2
+    },
+    {
+     "yon": "short",
+     "fiyat": 52715.79,
+     "uzaklik_%": 13.3,
+     "tahmini_musd": 85.0
+    }
+   ]
+  },
+  "ETH": {
+   "fiyat": 1432.6,
+   "long_tasfiye_alti": [
+    {
+     "yon": "long",
+     "fiyat": 1397.23,
+     "uzaklik_%": -2.5,
+     "tahmini_musd": 57.0
+    },
+    {
+     "yon": "long",
+     "fiyat": 1335.75,
+     "uzaklik_%": -6.8,
+     "tahmini_musd": 60.6
+    },
+    {
+     "yon": "long",
+     "fiyat": 1315.86,
+     "uzaklik_%": -8.1,
+     "tahmini_musd": 60.8
+    }
+   ],
+   "short_tasfiye_ustu": [
+    {
+     "yon": "short",
+     "fiyat": 1741.05,
+     "uzaklik_%": 21.5,
+     "tahmini_musd": 87.5
+    },
+    {
+     "yon": "short",
+     "fiyat": 1758.55,
+     "uzaklik_%": 22.8,
+     "tahmini_musd": 75.7
+    },
+    {
+     "yon": "short",
+     "fiyat": 1776.23,
+     "uzaklik_%": 24.0,
+     "tahmini_musd": 103.3
+    }
+   ]
+  }
+ },
+ "uyarilar": [],
+ "kanit_sinyal": [
+  {
+   "sinyal": "Büyük trader ↔ kalabalık",
+   "donem": 142,
+   "arti_n": 7,
+   "arti_ort_%": -0.5,
+   "eksi_n": 10,
+   "eksi_ort_%": 0.3,
+   "fark_%": -0.8,
+   "t": -0.28
+  },
+  {
+   "sinyal": "Açık pozisyon ↔ fiyat",
+   "donem": 34,
+   "arti_n": 5,
+   "arti_ort_%": 0.7,
+   "eksi_n": 0,
+   "eksi_ort_%": null,
+   "fark_%": null,
+   "t": null
+  },
+  {
+   "sinyal": "Kaldıraç kalabalığı",
+   "donem": 142,
+   "arti_n": 0,
+   "arti_ort_%": null,
+   "eksi_n": 0,
+   "eksi_ort_%": null,
+   "fark_%": null,
+   "t": null
+  },
+  {
+   "sinyal": "Coinbase primi (ABD kurumları)",
+   "donem": 142,
+   "arti_n": 27,
+   "arti_ort_%": 0.8,
+   "eksi_n": 44,
+   "eksi_ort_%": -0.9,
+   "fark_%": 1.7,
+   "t": 1.37
+  },
+  {
+   "sinyal": "Stablecoin basımı",
+   "donem": 142,
+   "arti_n": 58,
+   "arti_ort_%": 0.3,
+   "eksi_n": 30,
+   "eksi_ort_%": -1.2,
+   "fark_%": 1.4,
+   "t": 0.99
+  },
+  {
+   "sinyal": "BlackRock ETF akışı",
+   "donem": 142,
+   "arti_n": 53,
+   "arti_ort_%": 0.5,
+   "eksi_n": 42,
+   "eksi_ort_%": -0.3,
+   "fark_%": 0.8,
+   "t": 0.65
+  },
+  {
+   "sinyal": "Toplam akıllı para skoru",
+   "donem": 142,
+   "arti_n": 61,
+   "arti_ort_%": 0.9,
+   "eksi_n": 47,
+   "eksi_ort_%": -0.7,
+   "fark_%": 1.6,
+   "t": 1.36
+  }
+ ],
+ "kanit_coin": {
+  "donem": 16,
+  "ic_ort": -0.018,
+  "t": -0.3,
+  "pozitif_%": 44.0
+ },
+ "veri": {
+  "vadeli_coin": 27,
+  "spot_coin": 41,
+  "coinbase": true,
+  "stablecoin": true,
+  "etf": [
+   "IBIT",
+   "ETHA"
+  ]
+ }
+}
