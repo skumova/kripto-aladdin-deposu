@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T21:57+00:00",
+ "guncelleme": "2026-12-14T22:00+00:00",
  "tarih": "2026-12-13",
  "durum": "NÖTR",
  "skor": -1,
@@ -1817,88 +1817,88 @@
  },
  "miknatis": {
   "BTC": {
-   "fiyat": 46521.52,
+   "fiyat": 46396.73,
    "long_tasfiye_alti": [
     {
      "yon": "long",
-     "fiyat": 45600.33,
+     "fiyat": 45478.01,
      "uzaklik_%": -2.0,
-     "tahmini_musd": 109.2
+     "tahmini_musd": 99.8
     },
     {
      "yon": "long",
-     "fiyat": 43160.04,
-     "uzaklik_%": -7.2,
-     "tahmini_musd": 86.4
+     "fiyat": 44577.49,
+     "uzaklik_%": -3.9,
+     "tahmini_musd": 78.3
     },
     {
      "yon": "long",
-     "fiyat": 42944.78,
+     "fiyat": 42829.58,
      "uzaklik_%": -7.7,
-     "tahmini_musd": 102.1
+     "tahmini_musd": 139.9
     }
    ],
    "short_tasfiye_ustu": [
     {
      "yon": "short",
-     "fiyat": 51671.95,
+     "fiyat": 51533.34,
      "uzaklik_%": 11.1,
-     "tahmini_musd": 83.0
+     "tahmini_musd": 73.8
     },
     {
      "yon": "short",
-     "fiyat": 52452.87,
+     "fiyat": 52312.17,
      "uzaklik_%": 12.7,
-     "tahmini_musd": 97.2
+     "tahmini_musd": 128.4
     },
     {
      "yon": "short",
-     "fiyat": 52715.79,
-     "uzaklik_%": 13.3,
-     "tahmini_musd": 85.0
+     "fiyat": 55825.4,
+     "uzaklik_%": 20.3,
+     "tahmini_musd": 76.6
     }
    ]
   },
   "ETH": {
-   "fiyat": 1432.6,
+   "fiyat": 1424.87,
    "long_tasfiye_alti": [
     {
      "yon": "long",
-     "fiyat": 1397.23,
-     "uzaklik_%": -2.5,
-     "tahmini_musd": 57.0
+     "fiyat": 1403.66,
+     "uzaklik_%": -1.5,
+     "tahmini_musd": 46.9
     },
     {
      "yon": "long",
-     "fiyat": 1335.75,
-     "uzaklik_%": -6.8,
-     "tahmini_musd": 60.6
+     "fiyat": 1335.2,
+     "uzaklik_%": -6.3,
+     "tahmini_musd": 54.6
     },
     {
      "yon": "long",
-     "fiyat": 1315.86,
-     "uzaklik_%": -8.1,
+     "fiyat": 1315.32,
+     "uzaklik_%": -7.7,
      "tahmini_musd": 60.8
     }
    ],
    "short_tasfiye_ustu": [
     {
      "yon": "short",
-     "fiyat": 1741.05,
-     "uzaklik_%": 21.5,
-     "tahmini_musd": 87.5
+     "fiyat": 1740.34,
+     "uzaklik_%": 22.1,
+     "tahmini_musd": 89.9
     },
     {
      "yon": "short",
-     "fiyat": 1758.55,
-     "uzaklik_%": 22.8,
-     "tahmini_musd": 75.7
+     "fiyat": 1757.83,
+     "uzaklik_%": 23.4,
+     "tahmini_musd": 73.6
     },
     {
      "yon": "short",
-     "fiyat": 1776.23,
-     "uzaklik_%": 24.0,
-     "tahmini_musd": 103.3
+     "fiyat": 1775.5,
+     "uzaklik_%": 24.6,
+     "tahmini_musd": 106.3
     }
    ]
   }
