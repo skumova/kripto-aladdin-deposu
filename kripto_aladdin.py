@@ -203,10 +203,12 @@ def _prim_oku(b):
 
 
 def prim_gun(sym, gun):
-    yol = os.path.join(VERI, "prim", sym, f"{gun}.csv")
+    yol = os.path.join(VERI, "prim_v2", sym, f"{gun}.csv")
     if os.path.exists(yol):
         try:
-            return pd.read_csv(yol, index_col=0, parse_dates=True)
+            onb = pd.read_csv(yol, index_col=0, parse_dates=True)
+            if len(onb) and onb["prim"].notna().all():
+                return onb
         except Exception:  # noqa: BLE001
             pass
     deger = None
@@ -688,14 +690,6 @@ def calistir(haftalik=False, rapor_yolu="aladdin.md", elle=None):
             spot[c] = d
     print(f"  spot: {len(spot)} coin")
     vad_coin = [c for c in evren if c in spot][: COIN_N + 10]
-    try:
-        dun = str(datetime.now(timezone.utc).date() - timedelta(days=2))
-        b = _get(f"{ARSIV}/premiumIndexKlines/BTCUSDT/1d/BTCUSDT-1d-{dun}.zip", json_=False, deneme=2)
-        z = zipfile.ZipFile(io.BytesIO(b))
-        print(f"  tanı prim ham: {z.read(z.namelist()[0])[:300]!r}")
-        print(f"  tanı prim oku: {_prim_oku(b)!r} · prim_gun: {prim_gun('BTCUSDT', dun)}")
-    except Exception as ex:  # noqa: BLE001
-        print(f"  tanı prim hata: {ex!r}")
     print(f"Vadeli arşiv (metrics + prim) {len(vad_coin)} coin…")
     vad = vadeli_indir(vad_coin, GECMIS_GUN_ANA, GECMIS_GUN_COIN)
     vad = {c: v for c, v in list(vad.items())[:COIN_N + 2]}
