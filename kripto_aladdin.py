@@ -211,7 +211,10 @@ def prim_gun(sym, gun):
         try:
             deger = _prim_oku(b)
             break
-        except Exception:  # noqa: BLE001
+        except Exception as ex:  # noqa: BLE001
+            if not getattr(prim_gun, "_uyari", False):
+                prim_gun._uyari = True
+                print(f"  prim okuma hatası {sym} {gun} {aralik}: {ex!r} · ilk baytlar {b[:60]!r}")
             continue
     if deger is None or not np.isfinite(deger):
         return None
@@ -683,6 +686,10 @@ def calistir(haftalik=False, rapor_yolu="aladdin.md", elle=None):
     vad = vadeli_indir(vad_coin, GECMIS_GUN_ANA, GECMIS_GUN_COIN)
     vad = {c: v for c, v in list(vad.items())[:COIN_N + 2]}
     print(f"  vadeli verisi olan: {len(vad)}")
+    for c in ("BTC", "ETH"):
+        if c in vad:
+            g = vad[c]["gunluk"]
+            print(f"  {c}: metrics {len(g)} gün, prim {int(g['prim'].notna().sum()) if 'prim' in g else 0} gün")
     print("Coinbase, stablecoin, ETF…")
     cb = coinbase("BTC-USD")
     stabil = stablecoin_arz()
