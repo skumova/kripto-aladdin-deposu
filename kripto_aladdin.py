@@ -190,7 +190,13 @@ def _prim_oku(b):
     z = zipfile.ZipFile(io.BytesIO(b))
     ham = z.read(z.namelist()[0]).decode("utf-8", errors="replace")
     ilk = ham.splitlines()[0] if ham else ""
-    d = pd.read_csv(io.StringIO(ham), header=0 if any(ch.isalpha() for ch in ilk) else None)
+    alan0 = ilk.split(",")[0].strip()
+    try:
+        float(alan0)
+        baslik = None          # ilk alan sayı → başlıksız dosya (5.5e-05 gibi değerler 'e' içerir!)
+    except ValueError:
+        baslik = 0
+    d = pd.read_csv(io.StringIO(ham), header=baslik)
     d = d.iloc[:, :5]
     d.columns = ["t", "open", "high", "low", "close"]
     return float(((pd.to_numeric(d["open"], errors="coerce") + pd.to_numeric(d["close"], errors="coerce")) / 2).mean())
@@ -682,15 +688,6 @@ def calistir(haftalik=False, rapor_yolu="aladdin.md", elle=None):
             spot[c] = d
     print(f"  spot: {len(spot)} coin")
     vad_coin = [c for c in evren if c in spot][: COIN_N + 10]
-    try:
-        import requests  # noqa: PLC0415
-        dun = str(datetime.now(timezone.utc).date() - timedelta(days=2))
-        for aralik in ("1d", "1h"):
-            u = f"{ARSIV}/premiumIndexKlines/BTCUSDT/{aralik}/BTCUSDT-{aralik}-{dun}.zip"
-            r = requests.get(u, timeout=30, headers={"User-Agent": "kripto-aladdin/1.0"})
-            print(f"  tanı prim {aralik}: HTTP {r.status_code}, {len(r.content)} bayt, {r.content[:40]!r}")
-    except Exception as ex:  # noqa: BLE001
-        print(f"  tanı prim hata: {ex!r}")
     print(f"Vadeli arşiv (metrics + prim) {len(vad_coin)} coin…")
     vad = vadeli_indir(vad_coin, GECMIS_GUN_ANA, GECMIS_GUN_COIN)
     vad = {c: v for c, v in list(vad.items())[:COIN_N + 2]}
