@@ -1,0 +1,108 @@
+name: Kripto Aladdin
+
+# GÜNLÜK (08:41 TR — Binance'in önceki gün arşivi yayımlandıktan sonra): akıllı para işaretleri,
+#   coin skorları, Aladdin risk motoru, tasfiye mıknatısları → sonuc/panel.json (canlı panel).
+#   Akıllı para durumu değişirse (BİRİKİM/NÖTR/DAĞITIM) Issue → e-posta.
+# HAFTALIK (Pazar 11:17 TR): + kanıt testleri → rapor Issue'su (e-posta).
+# Zamanlar UTC (TR = UTC+3).
+
+on:
+  schedule:
+    - cron: "41 5 * * *"
+    - cron: "17 8 * * 0"
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "gunluk · haftalik · selftest"
+        type: choice
+        options: [haftalik, gunluk, selftest]
+        default: haftalik
+      portfoy:
+        description: "İsteğe bağlı portföy (COIN:ADET, ör. BTC:0.01,ETH:0.2). Boşsa portfoy.json."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: aladdin
+  cancel-in-progress: false
+
+jobs:
+  aladdin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      MOD: ${{ github.event.inputs.mod || (github.event.schedule == '17 8 * * 0' && 'haftalik' || 'gunluk') }}
+      PORTFOY: ${{ github.event.inputs.portfoy }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Bağımlılıklar
+        run: pip install --quiet -r requirements.txt
+      - name: Öz test
+        run: python kripto_aladdin.py --selftest
+      - name: Arşiv önbelleği
+        if: env.MOD != 'selftest'
+        uses: actions/cache/restore@v4
+        with:
+          path: veri
+          key: aladdin-veri-${{ github.run_id }}
+          restore-keys: aladdin-veri-
+      - name: Kripto Aladdin
+        id: motor
+        if: env.MOD != 'selftest'
+        run: |
+          set -o pipefail
+          python kripto_aladdin.py --$MOD --rapor aladdin.md | tee aladdin_log.txt
+          cat aladdin.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Arşiv önbelleğini kaydet
+        if: always() && env.MOD != 'selftest'
+        uses: actions/cache/save@v4
+        with:
+          path: veri
+          key: aladdin-veri-${{ github.run_id }}
+      - name: Sonucu depoya işle
+        if: success() && env.MOD != 'selftest'
+        run: |
+          git config user.name "aladdin-bot"
+          git config user.email "aladdin-bot@users.noreply.github.com"
+          git add sonuc
+          if git diff --cached --quiet; then echo "değişiklik yok"; exit 0; fi
+          git commit -m "aladdin: $MOD $(TZ=Europe/Istanbul date +%F)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
+      - name: Rapor Issue'su (haftalık ya da durum değişimi → e-posta)
+        if: success() && env.MOD != 'selftest' && (env.MOD == 'haftalik' || steps.motor.outputs.degisti == 'true')
+        uses: actions/github-script@v7
+        env:
+          DURUM: ${{ steps.motor.outputs.durum }}
+        with:
+          script: |
+            const fs = require('fs');
+            const rapor = fs.readFileSync('aladdin.md', 'utf8');
+            const gun = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);
+            const tur = process.env.MOD === 'haftalik' ? 'haftalık rapor' : 'DURUM DEĞİŞTİ';
+            await github.rest.issues.create({
+              owner: context.repo.owner, repo: context.repo.repo,
+              title: `🧠 Kripto Aladdin — ${gun} — ${tur} — ${process.env.DURUM}`,
+              body: rapor + `\n\n@${context.repo.owner}`,
+              assignees: [context.repo.owner],
+            });
+      - name: Hata bildirimi
+        if: failure() && github.event_name == 'schedule'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const gun = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);
+            await github.rest.issues.create({
+              owner: context.repo.owner, repo: context.repo.repo,
+              title: `🧠 Kripto Aladdin — ${gun} — HATA`,
+              body: `@${context.repo.owner} Kripto Aladdin çalışamadı. Log: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`,
+              assignees: [context.repo.owner],
+            });
