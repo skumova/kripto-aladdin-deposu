@@ -185,6 +185,17 @@ def metrics_gun(sym, gun):
     return h
 
 
+def _prim_oku(b):
+    """premiumIndexKlines zip → (open+close)/2 ortalaması; başlıklı ya da başlıksız."""
+    z = zipfile.ZipFile(io.BytesIO(b))
+    ham = z.read(z.namelist()[0]).decode("utf-8", errors="replace")
+    ilk = ham.splitlines()[0] if ham else ""
+    d = pd.read_csv(io.StringIO(ham), header=0 if any(ch.isalpha() for ch in ilk) else None)
+    d = d.iloc[:, :5]
+    d.columns = ["t", "open", "high", "low", "close"]
+    return float(((pd.to_numeric(d["open"], errors="coerce") + pd.to_numeric(d["close"], errors="coerce")) / 2).mean())
+
+
 def prim_gun(sym, gun):
     yol = os.path.join(VERI, "prim", sym, f"{gun}.csv")
     if os.path.exists(yol):
@@ -192,21 +203,19 @@ def prim_gun(sym, gun):
             return pd.read_csv(yol, index_col=0, parse_dates=True)
         except Exception:  # noqa: BLE001
             pass
-    b = _get(f"{ARSIV}/premiumIndexKlines/{sym}/1d/{sym}-1d-{gun}.zip", json_=False, deneme=2)
-    if b is None:
+    deger = None
+    for aralik in ("1d", "1h", "8h"):          # günlük klasörde 1d yoksa saatlikten ortalama
+        b = _get(f"{ARSIV}/premiumIndexKlines/{sym}/{aralik}/{sym}-{aralik}-{gun}.zip", json_=False, deneme=2)
+        if b is None:
+            continue
+        try:
+            deger = _prim_oku(b)
+            break
+        except Exception:  # noqa: BLE001
+            continue
+    if deger is None or not np.isfinite(deger):
         return None
-    try:
-        d = _zip_csv(b)
-        if not str(d.columns[0]).replace(".", "").isdigit():
-            d = d.iloc[:, :5]
-        else:  # başlıksız dosya
-            d = pd.read_csv(io.BytesIO(zipfile.ZipFile(io.BytesIO(b)).read(zipfile.ZipFile(io.BytesIO(b)).namelist()[0])),
-                            header=None).iloc[:, :5]
-        d.columns = ["t", "open", "high", "low", "close"]
-        out = pd.DataFrame({"prim": (pd.to_numeric(d["open"]) + pd.to_numeric(d["close"])) / 2},
-                           index=[pd.Timestamp(gun)])
-    except Exception:  # noqa: BLE001
-        return None
+    out = pd.DataFrame({"prim": [deger]}, index=[pd.Timestamp(gun)])
     os.makedirs(os.path.dirname(yol), exist_ok=True)
     out.to_csv(yol)
     return out
@@ -502,7 +511,11 @@ def getiri_matrisi(spot, coinler, gun=365):
 def risk_motoru(spot, coin_tab, durum):
     adaylar = ["BTC", "ETH"]
     if len(coin_tab):
-        alts = coin_tab[(coin_tab["akilli_skor"] > 0) & ~coin_tab.index.isin(["BTC", "ETH"])]
+        f7 = pd.to_numeric(coin_tab["fiyat_7g_%"], errors="coerce").fillna(0)
+        o7 = pd.to_numeric(coin_tab["oi_7g_%"], errors="coerce").fillna(0)
+        isinmis = (f7 > 50) | (o7 > 150)                     # pompa: Aladdin kovalamaz
+        gecmis = pd.Series({c: len(spot[c]) >= 180 if c in spot else False for c in coin_tab.index})
+        alts = coin_tab[(coin_tab["akilli_skor"] > 0) & ~coin_tab.index.isin(["BTC", "ETH"]) & ~isinmis & gecmis]
         adaylar += list(alts.head(ALT_N).index)
     adaylar = [c for c in adaylar if c in spot]
     R = getiri_matrisi(spot, adaylar, 180)
@@ -640,6 +653,10 @@ def uyarilar(T, risk, senaryo, motor, coin_tab):
         for c, r in coin_tab.iterrows():
             if r.get("prim_z") is not None and pd.notna(r["prim_z"]) and r["prim_z"] > 2:
                 u.append(f"🟡 {c}: vadelide aşırı long (prim z {_f(r['prim_z'], 1)}) — tasfiye mıknatısı aşağıda.")
+    if len(coin_tab):
+        for c, r in coin_tab.iterrows():
+            if (r.get("fiyat_7g_%") or 0) > 50 or (r.get("oi_7g_%") or 0) > 150:
+                u.append(f"🟠 {c}: aşırı ısınmış (fiyat 7g %{_f(r.get('fiyat_7g_%'))}, OI 7g %{_f(r.get('oi_7g_%'))}) — skor yüksek olsa da portföye alınmadı.")
     kotu = min(senaryo, key=lambda x: x["portfoy_%"] or 0) if senaryo else None
     if kotu and (kotu["portfoy_%"] or 0) < -35:
         u.append(f"🔴 En kötü senaryoda ({kotu['senaryo']}) kayıp %{_f(-kotu['portfoy_%'])}.")
