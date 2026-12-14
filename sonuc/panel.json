@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T22:03+00:00",
+ "guncelleme": "2026-12-14T22:11+00:00",
  "tarih": "2026-12-13",
  "durum": "NÖTR",
  "skor": 0,
@@ -1761,59 +1761,53 @@
   }
  ],
  "katki": {
-  "toplam_usdt": 250.0,
-  "usdt_bekleyen": 74.23,
+  "toplam_usdt": 200.0,
+  "usdt_bekleyen": 59.38,
   "liste": [
    {
     "coin": "ETH",
-    "usdt": 38.35,
+    "usdt": 30.68,
     "fiyat": 1469.86,
-    "adet": 0.026091
+    "adet": 0.020873
    },
    {
     "coin": "TRX",
-    "usdt": 26.38,
+    "usdt": 21.1,
     "fiyat": 0.2765,
-    "adet": 95.388788
+    "adet": 76.311031
    },
    {
     "coin": "BNB",
-    "usdt": 26.38,
+    "usdt": 21.1,
     "fiyat": 449.19,
-    "adet": 0.058717
+    "adet": 0.046973
    },
    {
     "coin": "BTC",
-    "usdt": 25.2,
+    "usdt": 20.16,
     "fiyat": 47601.21,
-    "adet": 0.000529
+    "adet": 0.000424
    },
    {
     "coin": "LTC",
-    "usdt": 24.38,
+    "usdt": 19.5,
     "fiyat": 40.04,
-    "adet": 0.608766
+    "adet": 0.487013
    },
    {
     "coin": "SAPIEN",
-    "usdt": 20.7,
+    "usdt": 16.56,
     "fiyat": 0.03568,
-    "adet": 580.156951
+    "adet": 464.125561
    },
    {
     "coin": "STRK",
-    "usdt": 8.62,
+    "usdt": 6.9,
     "fiyat": 0.03843,
-    "adet": 224.434036
-   },
-   {
-    "coin": "INIT",
-    "usdt": 5.77,
-    "fiyat": 0.16223,
-    "adet": 35.597608
+    "adet": 179.547229
    }
   ],
-  "varsayim": true
+  "varsayim": false
  },
  "miknatis": {
   "BTC": {
