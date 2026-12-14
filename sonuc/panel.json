@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T21:46+00:00",
+ "guncelleme": "2026-12-14T21:49+00:00",
  "tarih": "2026-12-13",
  "durum": "NÖTR",
  "skor": -1,
@@ -1609,120 +1609,120 @@
   }
  ],
  "motor": {
-  "tahmini_vol_%": 50.9,
-  "vol_carpan": 0.88,
+  "tahmini_vol_%": 48.7,
+  "vol_carpan": 0.92,
   "durum_carpan": 0.75,
-  "kripto_maruziyet_%": 66.3,
-  "usdt_%": 33.7,
-  "ort_korelasyon": 0.53,
+  "kripto_maruziyet_%": 69.4,
+  "usdt_%": 30.6,
+  "ort_korelasyon": 0.59,
   "korelasyon_cokusu": false,
   "gerekce": [
-   "Hedef oynaklık %45 / kripto sepetinin tahmini oynaklığı %51 → ×0,88",
+   "Hedef oynaklık %45 / kripto sepetinin tahmini oynaklığı %49 → ×0,92",
    "Akıllı para durumu NÖTR → ×0,75",
-   "30 günlük ortalama korelasyon 0,53"
+   "30 günlük ortalama korelasyon 0,59"
   ]
  },
  "hedef": [
   {
    "coin": "ETH",
-   "agirlik_%": 13.3
+   "agirlik_%": 13.0
   },
   {
    "coin": "TRX",
-   "agirlik_%": 10.0
+   "agirlik_%": 10.4
   },
   {
    "coin": "BNB",
-   "agirlik_%": 10.0
+   "agirlik_%": 10.4
   },
   {
    "coin": "ADA",
-   "agirlik_%": 9.4
-  },
-  {
-   "coin": "LTC",
    "agirlik_%": 9.2
   },
   {
-   "coin": "BTC",
-   "agirlik_%": 8.6
+   "coin": "LTC",
+   "agirlik_%": 9.0
   },
   {
-   "coin": "EDEN",
-   "agirlik_%": 3.7
+   "coin": "BTC",
+   "agirlik_%": 8.4
+  },
+  {
+   "coin": "SAPIEN",
+   "agirlik_%": 6.8
   },
   {
    "coin": "INIT",
-   "agirlik_%": 2.2
+   "agirlik_%": 2.1
   },
   {
    "coin": "USDT",
-   "agirlik_%": 33.7
+   "agirlik_%": 30.6
   }
  ],
  "analiz_adi": "Aladdin'in önerdiği portföy (1.000 USDT varsayımı)",
  "portfoy_kaynak": null,
  "deger_usdt": 1000.0,
  "risk": {
-  "vol_yil_%": 29.3,
-  "var95_30g_%": 21.8,
-  "cvar95_30g_%": 24.5,
-  "var95_30g_usdt": 218.08,
-  "beta_btc": 0.59,
-  "en_kotu_dusus_%": -40.0,
-  "etkin_bahis": 6.4,
+  "vol_yil_%": 30.2,
+  "var95_30g_%": 22.8,
+  "cvar95_30g_%": 25.8,
+  "var95_30g_usdt": 227.69,
+  "beta_btc": 0.61,
+  "en_kotu_dusus_%": -45.1,
+  "etkin_bahis": 6.5,
   "tablo": [
    {
     "coin": "ETH",
-    "agirlik_%": 13.3,
-    "risk_katki_%": 23.5,
+    "agirlik_%": 13.0,
+    "risk_katki_%": 22.4,
     "oynaklik_%": 61.2
    },
    {
     "coin": "ADA",
-    "agirlik_%": 9.4,
-    "risk_katki_%": 19.4,
+    "agirlik_%": 9.2,
+    "risk_katki_%": 18.5,
     "oynaklik_%": 74.0
    },
    {
-    "coin": "LTC",
-    "agirlik_%": 9.2,
-    "risk_katki_%": 13.9,
-    "oynaklik_%": 56.9
-   },
-   {
     "coin": "BNB",
-    "agirlik_%": 10.0,
-    "risk_katki_%": 13.2,
+    "agirlik_%": 10.4,
+    "risk_katki_%": 13.5,
     "oynaklik_%": 48.9
    },
    {
+    "coin": "LTC",
+    "agirlik_%": 9.0,
+    "risk_katki_%": 13.4,
+    "oynaklik_%": 56.9
+   },
+   {
+    "coin": "SAPIEN",
+    "agirlik_%": 6.8,
+    "risk_katki_%": 13.2,
+    "oynaklik_%": 92.3
+   },
+   {
     "coin": "BTC",
-    "agirlik_%": 8.6,
-    "risk_katki_%": 11.7,
+    "agirlik_%": 8.4,
+    "risk_katki_%": 11.2,
     "oynaklik_%": 49.0
    },
    {
-    "coin": "EDEN",
-    "agirlik_%": 3.7,
-    "risk_katki_%": 10.3,
-    "oynaklik_%": 174.6
-   },
-   {
     "coin": "INIT",
-    "agirlik_%": 2.2,
-    "risk_katki_%": 4.4,
+    "agirlik_%": 2.1,
+    "risk_katki_%": 4.0,
     "oynaklik_%": 167.0
    },
    {
     "coin": "TRX",
-    "agirlik_%": 10.0,
+    "agirlik_%": 10.4,
     "risk_katki_%": 3.6,
     "oynaklik_%": 26.4
    },
    {
     "coin": "USDT",
-    "agirlik_%": 33.7,
+    "agirlik_%": 30.6,
     "risk_katki_%": 0.0,
     "oynaklik_%": 0.0
    }
@@ -1731,86 +1731,86 @@
  "senaryo": [
   {
    "senaryo": "BTC −%15 tek gün (kaldıraç tasfiye zinciri)",
-   "portfoy_%": -10.6,
-   "usdt": -106.46,
+   "portfoy_%": -11.1,
+   "usdt": -111.14,
    "en_cok": "ADA %-21,8"
   },
   {
    "senaryo": "BTC −%30",
-   "portfoy_%": -18.9,
-   "usdt": -188.93,
+   "portfoy_%": -19.6,
+   "usdt": -195.76,
    "en_cok": "ADA %-34,0"
   },
   {
    "senaryo": "Ayı piyasası: BTC −%50",
-   "portfoy_%": -33.4,
-   "usdt": -334.31,
+   "portfoy_%": -34.5,
+   "usdt": -345.17,
    "en_cok": "ADA %-55,4"
   },
   {
    "senaryo": "ETH −%40",
-   "portfoy_%": -21.5,
-   "usdt": -214.54,
+   "portfoy_%": -22.2,
+   "usdt": -221.95,
    "en_cok": "ETH %-40,0"
   },
   {
    "senaryo": "Son 1 yılın en kötü haftası (2026-12-05, BTC %-27,4)",
-   "portfoy_%": -13.8,
-   "usdt": -138.17,
+   "portfoy_%": -15.0,
+   "usdt": -150.38,
    "en_cok": ""
   }
  ],
  "katki": {
   "toplam_usdt": 250.0,
-  "usdt_bekleyen": 84.17,
+  "usdt_bekleyen": 76.6,
   "liste": [
    {
     "coin": "ETH",
-    "usdt": 33.2,
+    "usdt": 32.5,
     "fiyat": 1469.86,
-    "adet": 0.022587
+    "adet": 0.022111
    },
    {
     "coin": "TRX",
-    "usdt": 24.88,
+    "usdt": 26.0,
     "fiyat": 0.2765,
-    "adet": 89.963834
+    "adet": 94.03255
    },
    {
     "coin": "BNB",
-    "usdt": 24.88,
+    "usdt": 25.93,
     "fiyat": 449.19,
-    "adet": 0.055377
+    "adet": 0.057715
    },
    {
     "coin": "ADA",
-    "usdt": 23.62,
+    "usdt": 23.12,
     "fiyat": 0.1237,
-    "adet": 190.986257
+    "adet": 186.94422
    },
    {
     "coin": "LTC",
-    "usdt": 22.95,
+    "usdt": 22.47,
     "fiyat": 40.04,
-    "adet": 0.573177
+    "adet": 0.561314
    },
    {
     "coin": "BTC",
-    "usdt": 21.55,
+    "usdt": 21.1,
     "fiyat": 47601.21,
-    "adet": 0.000453
+    "adet": 0.000443
    },
    {
-    "coin": "EDEN",
-    "usdt": 9.25,
-    "fiyat": 0.13451,
-    "adet": 68.768121
+    "coin": "SAPIEN",
+    "usdt": 16.9,
+    "fiyat": 0.03568,
+    "adet": 473.654709
    },
    {
     "coin": "INIT",
-    "usdt": 5.5,
+    "usdt": 5.38,
     "fiyat": 0.16223,
-    "adet": 33.902484
+    "adet": 33.131973
    }
   ],
   "varsayim": true
@@ -1903,7 +1903,10 @@
    ]
   }
  },
- "uyarilar": [],
+ "uyarilar": [
+  "🟠 EDEN: aşırı ısınmış (fiyat 7g %284,3, OI 7g %1.859,4) — skor yüksek olsa da portföye alınmadı.",
+  "🟠 AT: aşırı ısınmış (fiyat 7g %56,6, OI 7g %209,0) — skor yüksek olsa da portföye alınmadı."
+ ],
  "kanit_sinyal": [
   {
    "sinyal": "Büyük trader ↔ kalabalık",
