@@ -8,7 +8,10 @@ name: Kripto Aladdin
 
 on:
   schedule:
-    - cron: "41 5 * * *"
+    - cron: "41 5 * * *"    # 08:41 TR asıl deneme
+    - cron: "23 7 * * *"    # 10:23 TR yedek
+    - cron: "47 9 * * *"    # 12:47 TR yedek
+    - cron: "13 12 * * *"   # 15:13 TR yedek
     - cron: "17 8 * * 0"
   workflow_dispatch:
     inputs:
@@ -31,7 +34,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  kontrol:
+    # GitHub zamanlayıcısı gecikebildiği için günde birkaç deneme var; bugünün verisi zaten varsa ana iş atlanır.
+    runs-on: ubuntu-latest
+    outputs:
+      atla: ${{ steps.k.outputs.atla }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: k
+        env:
+          OLAY: ${{ github.event_name }}
+          ZAMAN: ${{ github.event.schedule }}
+        run: |
+          if [ "$OLAY" != "schedule" ] || [ "$ZAMAN" = "17 8 * * 0" ]; then echo "atla=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime as dt
+          try:
+              g = json.load(open("sonuc/panel.json"))["guncelleme"]
+              t = dt.datetime.fromisoformat(g)
+          except Exception:
+              print("atla=false"); raise SystemExit
+          simdi = dt.datetime.now(dt.timezone.utc)
+          esik = simdi.replace(hour=5, minute=0, second=0, microsecond=0)
+          print("atla=" + ("true" if simdi >= esik and t >= esik else "false"))
+          PY
+          cat "$GITHUB_OUTPUT"
+
   aladdin:
+    needs: kontrol
+    if: needs.kontrol.outputs.atla != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
@@ -83,6 +114,28 @@ jobs:
             sleep 5
           done
           if [ "$ok" != 1 ]; then echo "::error::Sonuç depoya gönderilemedi"; exit 1; fi
+      - name: Açık panel deposuna gönder (skumova/aladdin-panel)
+        if: success() && env.MOD != 'selftest'
+        env:
+          PANEL_TOKEN: ${{ secrets.PANEL_TOKEN }}
+        run: |
+          if [ -z "$PANEL_TOKEN" ]; then echo "PANEL_TOKEN tanımlı değil, açık depoya gönderim atlandı"; exit 0; fi
+          git clone -q --depth 1 "https://x-access-token:${PANEL_TOKEN}@github.com/skumova/aladdin-panel.git" /tmp/panel
+          mkdir -p /tmp/panel/kripto
+          cp sonuc/panel.json /tmp/panel/kripto/panel.json
+          cd /tmp/panel
+          git config user.name "aladdin-bot"
+          git config user.email "aladdin-bot@users.noreply.github.com"
+          git add kripto/panel.json
+          if git diff --cached --quiet; then echo "açık depoda değişiklik yok"; exit 0; fi
+          git commit -q -m "kripto: $(TZ=Europe/Istanbul date '+%F %H:%M')"
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs -q origin main && git push -q; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          if [ "$ok" != 1 ]; then echo "::error::Açık panel deposuna gönderilemedi"; exit 1; fi
       - name: Rapor Issue'su (haftalık ya da durum değişimi → e-posta)
         if: success() && env.MOD != 'selftest' && (env.MOD == 'haftalik' || steps.motor.outputs.degisti == 'true')
         uses: actions/github-script@v7
