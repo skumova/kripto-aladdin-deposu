@@ -76,7 +76,13 @@ jobs:
           git add sonuc
           if git diff --cached --quiet; then echo "değişiklik yok"; exit 0; fi
           git commit -m "aladdin: $MOD $(TZ=Europe/Istanbul date +%F)"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs -q origin main && git push; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          if [ "$ok" != 1 ]; then echo "::error::Sonuç depoya gönderilemedi"; exit 1; fi
       - name: Rapor Issue'su (haftalık ya da durum değişimi → e-posta)
         if: success() && env.MOD != 'selftest' && (env.MOD == 'haftalik' || steps.motor.outputs.degisti == 'true')
         uses: actions/github-script@v7
