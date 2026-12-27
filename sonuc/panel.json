@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T12:05+00:00",
+ "guncelleme": "2026-12-27T15:20+00:00",
  "tarih": "2026-12-26",
  "durum": "NÖTR",
  "skor": 1,
@@ -1319,7 +1319,7 @@
    "fiyat_7g_%": 4.8,
    "prim_z": 0.38,
    "agresif_alici_%": -0.39,
-   "akilli_skor": 0.68
+   "akilli_skor": 0.67
   },
   {
    "coin": "PIXEL",
@@ -1330,29 +1330,7 @@
    "fiyat_7g_%": 2.1,
    "prim_z": 2.71,
    "agresif_alici_%": 4.7,
-   "akilli_skor": 0.58
-  },
-  {
-   "coin": "MOVE",
-   "ayrisma_z": -0.09,
-   "oi_fiyat": 1,
-   "oi_etiket": "yeni para long'a giriyor",
-   "oi_7g_%": 523.3,
-   "fiyat_7g_%": 28.6,
-   "prim_z": -0.53,
-   "agresif_alici_%": 2.48,
-   "akilli_skor": 0.52
-  },
-  {
-   "coin": "CHIP",
-   "ayrisma_z": 0.78,
-   "oi_fiyat": 1,
-   "oi_etiket": "yeni para long'a giriyor",
-   "oi_7g_%": 11.7,
-   "fiyat_7g_%": 8.8,
-   "prim_z": 1.84,
-   "agresif_alici_%": 1.02,
-   "akilli_skor": 0.33
+   "akilli_skor": 0.6
   },
   {
    "coin": "ZEC",
@@ -1377,6 +1355,17 @@
    "akilli_skor": 0.26
   },
   {
+   "coin": "EUL",
+   "ayrisma_z": 1.76,
+   "oi_fiyat": 0,
+   "oi_etiket": "long tasfiyesi (temizlik)",
+   "oi_7g_%": -12.2,
+   "fiyat_7g_%": -4.2,
+   "prim_z": 0.37,
+   "agresif_alici_%": 0.04,
+   "akilli_skor": 0.26
+  },
+  {
    "coin": "ADA",
    "ayrisma_z": 0.48,
    "oi_fiyat": 0,
@@ -1388,6 +1377,17 @@
    "akilli_skor": 0.25
   },
   {
+   "coin": "ARB",
+   "ayrisma_z": 0.17,
+   "oi_fiyat": 0,
+   "oi_etiket": "belirgin akış yok",
+   "oi_7g_%": 0.1,
+   "fiyat_7g_%": -4.4,
+   "prim_z": -0.59,
+   "agresif_alici_%": 1.64,
+   "akilli_skor": 0.25
+  },
+  {
    "coin": "ETH",
    "ayrisma_z": 1.67,
    "oi_fiyat": 0,
@@ -1396,7 +1396,7 @@
    "fiyat_7g_%": 1.0,
    "prim_z": -0.45,
    "agresif_alici_%": -0.75,
-   "akilli_skor": 0.24
+   "akilli_skor": 0.23
   },
   {
    "coin": "BNB",
@@ -1407,7 +1407,29 @@
    "fiyat_7g_%": 2.8,
    "prim_z": 1.43,
    "agresif_alici_%": 0.2,
-   "akilli_skor": 0.24
+   "akilli_skor": 0.23
+  },
+  {
+   "coin": "ALGO",
+   "ayrisma_z": 0.86,
+   "oi_fiyat": 0,
+   "oi_etiket": "belirgin akış yok",
+   "oi_7g_%": -5.3,
+   "fiyat_7g_%": 1.7,
+   "prim_z": -0.03,
+   "agresif_alici_%": 0.51,
+   "akilli_skor": 0.2
+  },
+  {
+   "coin": "HOME",
+   "ayrisma_z": 0.25,
+   "oi_fiyat": 1,
+   "oi_etiket": "yeni para long'a giriyor",
+   "oi_7g_%": 976.7,
+   "fiyat_7g_%": 144.0,
+   "prim_z": 1.68,
+   "agresif_alici_%": 0.14,
+   "akilli_skor": 0.16
   },
   {
    "coin": "STRK",
@@ -1432,17 +1454,6 @@
    "akilli_skor": 0.16
   },
   {
-   "coin": "HOME",
-   "ayrisma_z": 0.25,
-   "oi_fiyat": 1,
-   "oi_etiket": "yeni para long'a giriyor",
-   "oi_7g_%": 976.7,
-   "fiyat_7g_%": 144.0,
-   "prim_z": 1.68,
-   "agresif_alici_%": 0.14,
-   "akilli_skor": 0.16
-  },
-  {
    "coin": "TRX",
    "ayrisma_z": -0.56,
    "oi_fiyat": 0,
@@ -1451,7 +1462,7 @@
    "fiyat_7g_%": 1.0,
    "prim_z": 1.03,
    "agresif_alici_%": 2.9,
-   "akilli_skor": 0.11
+   "akilli_skor": 0.12
   },
   {
    "coin": "AT",
@@ -1462,7 +1473,7 @@
    "fiyat_7g_%": 10.2,
    "prim_z": -5.26,
    "agresif_alici_%": -1.41,
-   "akilli_skor": 0.11
+   "akilli_skor": 0.1
   },
   {
    "coin": "PROM",
@@ -1473,7 +1484,7 @@
    "fiyat_7g_%": 1.1,
    "prim_z": 3.87,
    "agresif_alici_%": 1.66,
-   "akilli_skor": 0.08
+   "akilli_skor": 0.09
   },
   {
    "coin": "DYM",
@@ -1484,7 +1495,7 @@
    "fiyat_7g_%": 10.4,
    "prim_z": -3.53,
    "agresif_alici_%": -2.03,
-   "akilli_skor": 0.05
+   "akilli_skor": 0.03
   },
   {
    "coin": "NEAR",
@@ -1520,17 +1531,6 @@
    "akilli_skor": -0.09
   },
   {
-   "coin": "COW",
-   "ayrisma_z": -0.52,
-   "oi_fiyat": 1,
-   "oi_etiket": "yeni para long'a giriyor",
-   "oi_7g_%": 76.6,
-   "fiyat_7g_%": 14.9,
-   "prim_z": 0.27,
-   "agresif_alici_%": -2.41,
-   "akilli_skor": -0.1
-  },
-  {
    "coin": "LTC",
    "ayrisma_z": 0.06,
    "oi_fiyat": 0,
@@ -1550,7 +1550,7 @@
    "fiyat_7g_%": -0.5,
    "prim_z": 0.42,
    "agresif_alici_%": -1.88,
-   "akilli_skor": -0.12
+   "akilli_skor": -0.13
   },
   {
    "coin": "SAHARA",
@@ -1561,7 +1561,7 @@
    "fiyat_7g_%": 5.8,
    "prim_z": -0.86,
    "agresif_alici_%": -1.32,
-   "akilli_skor": -0.12
+   "akilli_skor": -0.13
   },
   {
    "coin": "DOGE",
@@ -1583,7 +1583,7 @@
    "fiyat_7g_%": -1.1,
    "prim_z": 1.4,
    "agresif_alici_%": -0.75,
-   "akilli_skor": -0.16
+   "akilli_skor": -0.17
   },
   {
    "coin": "WLD",
@@ -1605,18 +1605,7 @@
    "fiyat_7g_%": 26.2,
    "prim_z": 4.68,
    "agresif_alici_%": 1.06,
-   "akilli_skor": -0.25
-  },
-  {
-   "coin": "UNI",
-   "ayrisma_z": -1.67,
-   "oi_fiyat": 0,
-   "oi_etiket": "belirgin akış yok",
-   "oi_7g_%": -11.7,
-   "fiyat_7g_%": -0.2,
-   "prim_z": -0.03,
-   "agresif_alici_%": -0.57,
-   "akilli_skor": -0.33
+   "akilli_skor": -0.24
   },
   {
    "coin": "PUMP",
@@ -1630,6 +1619,17 @@
    "akilli_skor": -0.33
   },
   {
+   "coin": "UNI",
+   "ayrisma_z": -1.67,
+   "oi_fiyat": 0,
+   "oi_etiket": "belirgin akış yok",
+   "oi_7g_%": -11.7,
+   "fiyat_7g_%": -0.2,
+   "prim_z": -0.03,
+   "agresif_alici_%": -0.57,
+   "akilli_skor": -0.34
+  },
+  {
    "coin": "ENA",
    "ayrisma_z": -1.17,
    "oi_fiyat": 0,
@@ -1638,7 +1638,7 @@
    "fiyat_7g_%": -2.3,
    "prim_z": 0.64,
    "agresif_alici_%": -1.38,
-   "akilli_skor": -0.39
+   "akilli_skor": -0.4
   },
   {
    "coin": "ID",
@@ -1649,7 +1649,7 @@
    "fiyat_7g_%": 5.9,
    "prim_z": -1.6,
    "agresif_alici_%": -4.03,
-   "akilli_skor": -0.39
+   "akilli_skor": -0.42
   },
   {
    "coin": "PNUT",
@@ -1660,124 +1660,124 @@
    "fiyat_7g_%": 0.0,
    "prim_z": 1.34,
    "agresif_alici_%": -1.7,
-   "akilli_skor": -0.48
+   "akilli_skor": -0.49
   }
  ],
  "motor": {
-  "tahmini_vol_%": 60.0,
+  "tahmini_vol_%": 59.9,
   "vol_carpan": 0.75,
   "durum_carpan": 0.75,
-  "kripto_maruziyet_%": 56.2,
-  "usdt_%": 43.8,
-  "ort_korelasyon": 0.49,
+  "kripto_maruziyet_%": 56.4,
+  "usdt_%": 43.6,
+  "ort_korelasyon": 0.39,
   "korelasyon_cokusu": false,
   "gerekce": [
    "Hedef oynaklık %45 / kripto sepetinin tahmini oynaklığı %60 → ×0,75",
    "Akıllı para durumu NÖTR → ×0,75",
-   "30 günlük ortalama korelasyon 0,49"
+   "30 günlük ortalama korelasyon 0,39"
   ]
  },
  "hedef": [
   {
    "coin": "BTC",
-   "agirlik_%": 10.4
+   "agirlik_%": 11.1
   },
   {
    "coin": "ETH",
-   "agirlik_%": 8.7
+   "agirlik_%": 9.2
   },
   {
    "coin": "ADA",
-   "agirlik_%": 8.4
+   "agirlik_%": 8.5
   },
   {
-   "coin": "BNB",
-   "agirlik_%": 8.4
+   "coin": "ARB",
+   "agirlik_%": 7.9
   },
   {
    "coin": "PIXEL",
-   "agirlik_%": 6.8
-  },
-  {
-   "coin": "CHIP",
-   "agirlik_%": 4.9
+   "agirlik_%": 7.3
   },
   {
    "coin": "ZEC",
-   "agirlik_%": 4.5
+   "agirlik_%": 4.8
   },
   {
    "coin": "BIGTIME",
-   "agirlik_%": 4.1
+   "agirlik_%": 4.4
+  },
+  {
+   "coin": "EUL",
+   "agirlik_%": 3.3
   },
   {
    "coin": "USDT",
-   "agirlik_%": 43.8
+   "agirlik_%": 43.6
   }
  ],
  "analiz_adi": "Aladdin'in önerdiği portföy (1.000 USDT varsayımı)",
  "portfoy_kaynak": null,
  "deger_usdt": 1000.0,
  "risk": {
-  "vol_yil_%": 30.9,
-  "var95_30g_%": 21.5,
-  "cvar95_30g_%": 24.2,
-  "var95_30g_usdt": 214.72,
-  "beta_btc": 0.58,
-  "en_kotu_dusus_%": -42.5,
-  "etkin_bahis": 7.5,
+  "vol_yil_%": 33.6,
+  "var95_30g_%": 25.4,
+  "cvar95_30g_%": 27.4,
+  "var95_30g_usdt": 254.3,
+  "beta_btc": 0.62,
+  "en_kotu_dusus_%": -42.9,
+  "etkin_bahis": 7.4,
   "tablo": [
    {
     "coin": "PIXEL",
-    "agirlik_%": 6.8,
-    "risk_katki_%": 17.8,
+    "agirlik_%": 7.3,
+    "risk_katki_%": 17.4,
     "oynaklik_%": 124.9
    },
    {
+    "coin": "ARB",
+    "agirlik_%": 7.9,
+    "risk_katki_%": 15.9,
+    "oynaklik_%": 94.5
+   },
+   {
     "coin": "ADA",
-    "agirlik_%": 8.4,
-    "risk_katki_%": 16.2,
+    "agirlik_%": 8.5,
+    "risk_katki_%": 14.9,
     "oynaklik_%": 74.0
    },
    {
     "coin": "ETH",
-    "agirlik_%": 8.7,
-    "risk_katki_%": 13.8,
+    "agirlik_%": 9.2,
+    "risk_katki_%": 13.4,
     "oynaklik_%": 61.9
    },
    {
     "coin": "BTC",
-    "agirlik_%": 10.4,
-    "risk_katki_%": 13.3,
+    "agirlik_%": 11.1,
+    "risk_katki_%": 12.6,
     "oynaklik_%": 49.9
    },
    {
     "coin": "ZEC",
-    "agirlik_%": 4.5,
-    "risk_katki_%": 11.7,
+    "agirlik_%": 4.8,
+    "risk_katki_%": 11.6,
     "oynaklik_%": 131.3
    },
    {
-    "coin": "CHIP",
-    "agirlik_%": 4.9,
-    "risk_katki_%": 10.3,
-    "oynaklik_%": 126.9
-   },
-   {
-    "coin": "BNB",
-    "agirlik_%": 8.4,
-    "risk_katki_%": 10.1,
-    "oynaklik_%": 49.0
+    "coin": "EUL",
+    "agirlik_%": 3.3,
+    "risk_katki_%": 7.4,
+    "oynaklik_%": 152.8
    },
    {
     "coin": "BIGTIME",
-    "agirlik_%": 4.1,
+    "agirlik_%": 4.4,
     "risk_katki_%": 6.8,
     "oynaklik_%": 92.1
    },
    {
     "coin": "USDT",
-    "agirlik_%": 43.8,
+    "agirlik_%": 43.6,
     "risk_katki_%": 0.0,
     "oynaklik_%": 0.0
    }
@@ -1786,174 +1786,174 @@
  "senaryo": [
   {
    "senaryo": "BTC −%15 tek gün (kaldıraç tasfiye zinciri)",
-   "portfoy_%": -10.7,
-   "usdt": -107.2,
+   "portfoy_%": -11.3,
+   "usdt": -113.24,
    "en_cok": "ZEC %-24,2"
   },
   {
    "senaryo": "BTC −%30",
-   "portfoy_%": -18.8,
-   "usdt": -187.72,
+   "portfoy_%": -19.8,
+   "usdt": -197.82,
    "en_cok": "ZEC %-37,4"
   },
   {
    "senaryo": "Ayı piyasası: BTC −%50",
-   "portfoy_%": -33.2,
-   "usdt": -332.39,
+   "portfoy_%": -34.8,
+   "usdt": -348.42,
    "en_cok": "ZEC %-59,8"
   },
   {
    "senaryo": "ETH −%40",
-   "portfoy_%": -21.5,
-   "usdt": -215.25,
+   "portfoy_%": -23.1,
+   "usdt": -231.01,
    "en_cok": "ZEC %-45,1"
   },
   {
    "senaryo": "Son 1 yılın en kötü haftası (2026-12-05, BTC %-27,4)",
-   "portfoy_%": -11.9,
-   "usdt": -118.62,
+   "portfoy_%": -9.0,
+   "usdt": -90.07,
    "en_cok": ""
   }
  ],
  "katki": {
   "toplam_usdt": 200.0,
-  "usdt_bekleyen": 87.56,
+  "usdt_bekleyen": 87.2,
   "liste": [
    {
     "coin": "BTC",
-    "usdt": 20.84,
+    "usdt": 22.16,
     "fiyat": 49345.75,
-    "adet": 0.000422
+    "adet": 0.000449
    },
    {
     "coin": "ETH",
-    "usdt": 17.32,
+    "usdt": 18.42,
     "fiyat": 1579.52,
-    "adet": 0.010965
+    "adet": 0.011662
    },
    {
     "coin": "ADA",
-    "usdt": 16.86,
+    "usdt": 16.92,
     "fiyat": 0.1271,
-    "adet": 132.651456
+    "adet": 133.123525
    },
    {
-    "coin": "BNB",
-    "usdt": 16.86,
-    "fiyat": 467.2,
-    "adet": 0.036087
+    "coin": "ARB",
+    "usdt": 15.82,
+    "fiyat": 0.1055,
+    "adet": 149.952607
    },
    {
     "coin": "PIXEL",
-    "usdt": 13.64,
+    "usdt": 14.66,
     "fiyat": 0.00248,
-    "adet": 5500.0
-   },
-   {
-    "coin": "CHIP",
-    "usdt": 9.82,
-    "fiyat": 0.02016,
-    "adet": 487.103175
+    "adet": 5911.290323
    },
    {
     "coin": "ZEC",
-    "usdt": 8.92,
+    "usdt": 9.52,
     "fiyat": 804.6,
-    "adet": 0.011086
+    "adet": 0.011832
    },
    {
     "coin": "BIGTIME",
-    "usdt": 8.18,
+    "usdt": 8.74,
     "fiyat": 0.00407,
-    "adet": 2009.82801
+    "adet": 2147.420147
+   },
+   {
+    "coin": "EUL",
+    "usdt": 6.56,
+    "fiyat": 0.702,
+    "adet": 9.344729
    }
   ],
   "varsayim": false
  },
  "miknatis": {
   "BTC": {
-   "fiyat": 50017.82,
+   "fiyat": 49845.65,
    "long_tasfiye_alti": [
     {
      "yon": "long",
-     "fiyat": 46172.27,
-     "uzaklik_%": -7.7,
-     "tahmini_musd": 96.8
+     "fiyat": 42475.66,
+     "uzaklik_%": -14.8,
+     "tahmini_musd": 112.2
     },
     {
      "yon": "long",
-     "fiyat": 42409.79,
+     "fiyat": 42263.81,
      "uzaklik_%": -15.2,
-     "tahmini_musd": 175.0
+     "tahmini_musd": 188.4
     },
     {
      "yon": "long",
-     "fiyat": 42198.27,
-     "uzaklik_%": -15.6,
-     "tahmini_musd": 94.4
+     "fiyat": 41220.32,
+     "uzaklik_%": -17.3,
+     "tahmini_musd": 90.8
     }
    ],
    "short_tasfiye_ustu": [
     {
      "yon": "short",
-     "fiyat": 51541.09,
-     "uzaklik_%": 3.0,
-     "tahmini_musd": 131.7
-    },
-    {
-     "yon": "short",
-     "fiyat": 51799.44,
+     "fiyat": 51621.14,
      "uzaklik_%": 3.6,
-     "tahmini_musd": 172.9
+     "tahmini_musd": 154.5
     },
     {
      "yon": "short",
-     "fiyat": 52320.03,
-     "uzaklik_%": 4.6,
-     "tahmini_musd": 145.8
+     "fiyat": 51879.89,
+     "uzaklik_%": 4.1,
+     "tahmini_musd": 177.0
+    },
+    {
+     "yon": "short",
+     "fiyat": 52401.29,
+     "uzaklik_%": 5.1,
+     "tahmini_musd": 139.5
     }
    ]
   },
   "ETH": {
-   "fiyat": 1598.48,
+   "fiyat": 1594.22,
    "long_tasfiye_alti": [
     {
      "yon": "long",
-     "fiyat": 1439.15,
-     "uzaklik_%": -10.0,
-     "tahmini_musd": 66.6
+     "fiyat": 1442.51,
+     "uzaklik_%": -9.5,
+     "tahmini_musd": 64.0
     },
     {
      "yon": "long",
-     "fiyat": 1417.72,
+     "fiyat": 1413.95,
      "uzaklik_%": -11.3,
-     "tahmini_musd": 67.5
+     "tahmini_musd": 97.5
     },
     {
      "yon": "long",
-     "fiyat": 1410.65,
-     "uzaklik_%": -11.8,
-     "tahmini_musd": 69.7
+     "fiyat": 1351.73,
+     "uzaklik_%": -15.2,
+     "tahmini_musd": 57.8
     }
    ],
    "short_tasfiye_ustu": [
     {
      "yon": "short",
-     "fiyat": 1630.77,
-     "uzaklik_%": 2.0,
-     "tahmini_musd": 147.3
+     "fiyat": 1675.96,
+     "uzaklik_%": 5.1,
+     "tahmini_musd": 117.4
     },
     {
      "yon": "short",
-     "fiyat": 1740.29,
+     "fiyat": 1727.0,
+     "uzaklik_%": 8.3,
+     "tahmini_musd": 102.9
+    },
+    {
+     "yon": "short",
+     "fiyat": 1735.65,
      "uzaklik_%": 8.9,
-     "tahmini_musd": 104.5
-    },
-    {
-     "yon": "short",
-     "fiyat": 1775.45,
-     "uzaklik_%": 11.1,
-     "tahmini_musd": 95.9
+     "tahmini_musd": 115.5
     }
    ]
   }
@@ -1964,7 +1964,6 @@
   "🟡 PROM: vadelide aşırı long (prim z 3,9) — tasfiye mıknatısı aşağıda.",
   "🟡 DOGE: vadelide aşırı long (prim z 2,4) — tasfiye mıknatısı aşağıda.",
   "🟡 CATI: vadelide aşırı long (prim z 4,7) — tasfiye mıknatısı aşağıda.",
-  "🟠 MOVE: aşırı ısınmış (fiyat 7g %28,6, OI 7g %523,3) — skor yüksek olsa da portföye alınmadı.",
   "🟠 HOME: aşırı ısınmış (fiyat 7g %144,0, OI 7g %976,7) — skor yüksek olsa da portföye alınmadı.",
   "🟠 CATI: aşırı ısınmış (fiyat 7g %26,2, OI 7g %229,8) — skor yüksek olsa da portföye alınmadı.",
   "🟠 ID: aşırı ısınmış (fiyat 7g %5,9, OI 7g %323,1) — skor yüksek olsa da portföye alınmadı."
@@ -1973,83 +1972,83 @@
   {
    "sinyal": "Büyük trader ↔ kalabalık",
    "donem": 142,
-   "arti_n": 7,
-   "arti_ort_%": -0.4,
-   "eksi_n": 10,
-   "eksi_ort_%": 2.9,
-   "fark_%": -3.3,
-   "t": -1.08
+   "arti_n": 8,
+   "arti_ort_%": 0.7,
+   "eksi_n": 7,
+   "eksi_ort_%": 4.3,
+   "fark_%": -3.6,
+   "t": -0.88
   },
   {
    "sinyal": "Açık pozisyon ↔ fiyat",
    "donem": 34,
    "arti_n": 4,
    "arti_ort_%": 0.7,
-   "eksi_n": 0,
-   "eksi_ort_%": null,
-   "fark_%": null,
+   "eksi_n": 1,
+   "eksi_ort_%": 9.1,
+   "fark_%": -8.4,
    "t": null
   },
   {
    "sinyal": "Kaldıraç kalabalığı",
    "donem": 142,
    "arti_n": 5,
-   "arti_ort_%": -1.7,
+   "arti_ort_%": -1.3,
    "eksi_n": 2,
    "eksi_ort_%": 0.6,
-   "fark_%": -2.3,
-   "t": -0.71
+   "fark_%": -1.9,
+   "t": -0.54
   },
   {
    "sinyal": "Coinbase primi (ABD kurumları)",
    "donem": 142,
    "arti_n": 27,
    "arti_ort_%": 1.3,
-   "eksi_n": 45,
-   "eksi_ort_%": -0.7,
-   "fark_%": 1.9,
-   "t": 1.29
+   "eksi_n": 44,
+   "eksi_ort_%": -0.8,
+   "fark_%": 2.1,
+   "t": 1.41
   },
   {
    "sinyal": "Stablecoin basımı",
    "donem": 142,
-   "arti_n": 55,
+   "arti_n": 54,
    "arti_ort_%": -0.2,
-   "eksi_n": 31,
-   "eksi_ort_%": -2.3,
-   "fark_%": 2.1,
-   "t": 1.34
+   "eksi_n": 32,
+   "eksi_ort_%": -1.9,
+   "fark_%": 1.7,
+   "t": 1.09
   },
   {
    "sinyal": "BlackRock ETF akışı",
    "donem": 142,
-   "arti_n": 49,
-   "arti_ort_%": -0.1,
-   "eksi_n": 39,
-   "eksi_ort_%": -0.8,
-   "fark_%": 0.7,
-   "t": 0.58
+   "arti_n": 48,
+   "arti_ort_%": -0.0,
+   "eksi_n": 40,
+   "eksi_ort_%": -0.6,
+   "fark_%": 0.6,
+   "t": 0.44
   },
   {
    "sinyal": "Toplam akıllı para skoru",
    "donem": 142,
    "arti_n": 61,
-   "arti_ort_%": 0.4,
-   "eksi_n": 48,
-   "eksi_ort_%": -0.4,
-   "fark_%": 0.8,
-   "t": 0.62
+   "arti_ort_%": 0.3,
+   "eksi_n": 47,
+   "eksi_ort_%": -0.6,
+   "fark_%": 0.9,
+   "t": 0.7
   }
  ],
  "kanit_coin": {
   "donem": 16,
-  "ic_ort": -0.002,
-  "t": -0.04,
-  "pozitif_%": 44.0
+  "ic_ort": -0.096,
+  "t": -1.93,
+  "pozitif_%": 25.0
  },
  "veri": {
   "vadeli_coin": 32,
-  "spot_coin": 42,
+  "spot_coin": 43,
   "coinbase": true,
   "stablecoin": true,
   "etf": [
